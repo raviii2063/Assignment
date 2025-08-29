@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Master Bootstrap framework - grid system, components, utilities, and customization for rapid web development.">
+    <title>Bootstrap - Portfolio</title>
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+    <a href="#main-content" class="sr-only sr-only-focusable">Skip to main content</a>
+    
+    <nav class="navbar navbar-expand-lg navbar-light fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <i class="fas fa-code me-2"></i>Portfolio
+            </a>
+            
+            <div class="d-flex align-items-center order-lg-3">
+                <button class="theme-toggle me-3" type="button" aria-label="Toggle dark mode">
+                    <i class="fas fa-moon"></i>
+                </button>
+                
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+            </div>
+            
+            <div class="collapse navbar-collapse order-lg-2" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="fullStackDropdown" role="button" data-bs-toggle="dropdown">Full Stack</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="full-stack/index.html">Overview</a></li>
+                            <li><a class="dropdown-item" href="full-stack/frontend.html">Frontend</a></li>
+                            <li><a class="dropdown-item" href="full-stack/backend.html">Backend</a></li>
+                            <li class="dropdown-divider"></li>
+                            <li class="dropdown-submenu">
+                                <a class="dropdown-item dropdown-toggle" href="full-stack/databases/index.html">Databases</a>
+                                <ul class="dropdown-menu">
+                                    <li><a class="dropdown-item" href="full-stack/databases/index.html">Overview</a></li>
+                                    <li><a class="dropdown-item" href="full-stack/databases/sql.html">SQL</a></li>
+                                    <li><a class="dropdown-item" href="full-stack/databases/nosql.html">NoSQL</a></li>
+                                    <li><a class="dropdown-item" href="full-stack/databases/mongodb.html">MongoDB</a></li>
+                                    <li><a class="dropdown-item" href="full-stack/databases/postgresql.html">PostgreSQL</a></li>
+                                    <li><a class="dropdown-item" href="full-stack/databases/mysql.html">MySQL</a></li>
+                                    <li><a class="dropdown-item" href="full-stack/databases/oracle.html">Oracle</a></li>
+                                    <li><a class="dropdown-item" href="full-stack/databases/firebase.html">Firebase</a></li>
+                                </ul>
+                            </li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="html.html">HTML</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="css.html">CSS</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="bootstrap.html">Bootstrap</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="javascript.html">JavaScript</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main id="main-content" class="pt-5">
+        <div class="container mt-4">
+            <nav aria-label="breadcrumb">
+                <ol class="breadcrumb">
+                    <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+                    <li class="breadcrumb-item active" aria-current="page">Bootstrap</li>
+                </ol>
+            </nav>
+        </div>
+
+        <section class="py-5">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-8 mx-auto text-center">
+                        <h1 class="display-4 fw-bold mb-4 fade-in">
+                            <i class="fab fa-bootstrap text-info me-3"></i>Bootstrap Framework
+                        </h1>
+                        <p class="lead text-muted fade-in">
+                            The world's most popular CSS framework for building responsive, mobile-first websites
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-4">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-10 mx-auto">
+                        <div class="card border-0 shadow-sm fade-in">
+                            <div class="card-body p-5">
+                                <h2 class="h3 fw-bold mb-4">Bootstrap Grid System</h2>
+                                <p class="mb-4">Bootstrap's grid system uses containers, rows, and columns to layout content. It's built with flexbox and is fully responsive.</p>
+                                
+                                <div class="row g-2 mb-2">
+                                    <div class="col-12">
+                                        <div class="bg-primary text-white p-2 rounded text-center">.col-12</div>
+                                    </div>
+                                </div>
+                                <div class="row g-2 mb-2">
+                                    <div class="col-md-8">
+                                        <div class="bg-success text-white p-2 rounded text-center">.col-md-8</div>
+                                    </div>
+                                    <div class="col-md-4">
+                                        <div class="bg-info text-white p-2 rounded text-center">.col-md-4</div>
+                                    </div>
+                                </div>
+                                <div class="row g-2">
+                                    <div class="col-sm-6 col-lg-3">
+                                        <div class="bg-warning text-dark p-2 rounded text-center">.col-sm-6 .col-lg-3</div>
+                                    </div>
+                                    <div class="col-sm-6 col-lg-3">
+                                        <div class="bg-danger text-white p-2 rounded text-center">.col-sm-6 .col-lg-3</div>
+                                    </div>
+                                    <div class="col-sm-6 col-lg-3">
+                                        <div class="bg-secondary text-white p-2 rounded text-center">.col-sm-6 .col-lg-3</div>
+                                    </div>
+                                    <div class="col-sm-6 col-lg-3">
+                                        <div class="bg-dark text-white p-2 rounded text-center">.col-sm-6 .col-lg-3</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-5 bg-light">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-10 mx-auto">
+                        <h2 class="text-center fw-bold mb-5 fade-in">Bootstrap Components Gallery</h2>
+                        
+                        <div class="row g-4">
+                            <div class="col-lg-4">
+                                <div class="card">
+                                    <div class="card-header">
+                                        <h5 class="card-title mb-0">Card Component</h5>
+                                    </div>
+                                    <div class="card-body">
+                                        <p class="card-text">Cards provide flexible content containers.</p>
+                                        <a href="#" class="btn btn-primary btn-sm">Action</a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-lg-4">
+                                <div class="card text-white bg-primary">
+                                    <div class="card-body">
+                                        <h5 class="card-title">Colored Card</h5>
+                                        <p class="card-text">Cards can have different colors and styles.</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-lg-4">
+                                <div class="card">
+                                    <div class="card-body">
+                                        <h5 class="card-title">Alerts & Badges</h5>
+                                        <div class="alert alert-success" role="alert">Success alert!</div>
+                                        <div>
+                                            <span class="badge bg-primary me-1">Primary</span>
+                                            <span class="badge bg-success me-1">Success</span>
+                                            <span class="badge bg-danger">Danger</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="row g-4 mt-2">
+                            <div class="col-lg-6">
+                                <div class="card">
+                                    <div class="card-body">
+                                        <h5 class="card-title">Button Groups</h5>
+                                        <div class="btn-group mb-3" role="group">
+                                            <button type="button" class="btn btn-outline-primary">Left</button>
+                                            <button type="button" class="btn btn-outline-primary">Middle</button>
+                                            <button type="button" class="btn btn-outline-primary">Right</button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-lg-6">
+                                <div class="card">
+                                    <div class="card-body">
+                                        <h5 class="card-title">Progress Bars</h5>
+                                        <div class="progress mb-2">
+                                            <div class="progress-bar" style="width: 25%">25%</div>
+                                        </div>
+                                        <div class="progress">
+                                            <div class="progress-bar bg-success progress-bar-striped" style="width: 75%">75%</div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-5">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-10 mx-auto">
+                        <h2 class="text-center fw-bold mb-5 fade-in">Utility Classes</h2>
+                        
+                        <div class="row g-4">
+                            <div class="col-lg-6">
+                                <div class="card border-0 shadow-sm fade-in">
+                                    <div class="card-body">
+                                        <h4 class="card-title text-primary">Spacing & Display</h4>
+                                        <div class="bg-light p-3 rounded">
+                                            <code>
+                                                m-{size} - Margin<br>
+                                                p-{size} - Padding<br>
+                                                d-none - Hide element<br>
+                                                d-block - Show as block<br>
+                                                d-flex - Flexbox display<br>
+                                                d-{breakpoint}-{value} - Responsive
+                                            </code>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="col-lg-6">
+                                <div class="card border-0 shadow-sm fade-in">
+                                    <div class="card-body">
+                                        <h4 class="card-title text-success">Text & Colors</h4>
+                                        <div class="mb-3">
+                                            <span class="text-primary">text-primary</span> |
+                                            <span class="text-success">text-success</span> |
+                                            <span class="text-danger">text-danger</span>
+                                        </div>
+                                        <div class="d-flex gap-2">
+                                            <span class="bg-primary text-white px-2 py-1 rounded">bg-primary</span>
+                                            <span class="bg-success text-white px-2 py-1 rounded">bg-success</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 mb-4">
+                    <h5><i class="fas fa-code me-2"></i>Portfolio</h5>
+                    <p class="text-muted">A comprehensive showcase of full stack development skills.</p>
+                </div>
+                <div class="col-lg-2 col-md-3 mb-4">
+                    <h6>Technologies</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="html.html">HTML</a></li>
+                        <li><a href="css.html">CSS</a></li>
+                        <li><a href="bootstrap.html">Bootstrap</a></li>
+                        <li><a href="javascript.html">JavaScript</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2 col-md-3 mb-4">
+                    <h6>Backend</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="databases/index.html">Databases</a></li>
+                        <li><a href="databases/mongodb.html">MongoDB</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2 col-md-3 mb-4">
+                    <h6>Portfolio</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2 col-md-3 mb-4">
+                    <h6>Resources</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="#" onclick="window.print()">Print Version</a></li>
+                    </ul>
+                </div>
+            </div>
+            <hr class="my-4">
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <p class="text-muted mb-0">&copy; 2025 Portfolio.</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <small class="text-muted">Designed for accessibility and performance</small>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <button class="back-to-top" aria-label="Back to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/main.js"></script>
+</body>
+</html>

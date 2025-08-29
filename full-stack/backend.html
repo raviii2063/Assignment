@@ -1,0 +1,537 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Backend Development - Server-side technologies, APIs, databases, and deployment strategies">
+    <meta name="keywords" content="backend development, server-side, APIs, Node.js, databases, authentication, deployment">
+    <meta name="author" content="Ravi Pandey">
+    
+    <title>Backend Development - Ravi Pandey Portfolio</title>
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../assets/css/styles.css">
+</head>
+<body>
+    <a href="#main-content" class="sr-only sr-only-focusable">Skip to main content</a>
+    
+    <nav class="navbar navbar-expand-lg navbar-light fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="../index.html">
+                <i class="fas fa-code me-2"></i>Ravi Pandey
+            </a>
+            
+            <div class="d-flex align-items-center order-lg-3">
+                <button class="theme-toggle me-3" type="button" aria-label="Toggle dark mode">
+                    <i class="fas fa-moon"></i>
+                </button>
+                
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+            </div>
+            
+            <div class="collapse navbar-collapse order-lg-2" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="../index.html">Home</a></li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle active" href="#" id="fullStackDropdown" role="button" data-bs-toggle="dropdown">Full Stack</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="index.html">Overview</a></li>
+                            <li><a class="dropdown-item" href="frontend.html">Frontend</a></li>
+                            <li><a class="dropdown-item active" href="backend.html">Backend</a></li>
+                            <li class="dropdown-divider"></li>
+                            <li class="dropdown-submenu">
+                                <a class="dropdown-item dropdown-toggle" href="databases/index.html">Databases</a>
+                            </li>
+                        </ul>
+                    </li>
+                    <li class="nav-item"><a class="nav-link" href="../html.html">HTML</a></li>
+                    <li class="nav-item"><a class="nav-link" href="../css.html">CSS</a></li>
+                    <li class="nav-item"><a class="nav-link" href="../bootstrap.html">Bootstrap</a></li>
+                    <li class="nav-item"><a class="nav-link" href="../javascript.html">JavaScript</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main id="main-content" class="pt-5">
+        <div class="container mt-4">
+            <nav aria-label="breadcrumb">
+                <ol class="breadcrumb">
+                    <li class="breadcrumb-item"><a href="../index.html">Home</a></li>
+                    <li class="breadcrumb-item"><a href="index.html">Full Stack</a></li>
+                    <li class="breadcrumb-item active" aria-current="page">Backend</li>
+                </ol>
+            </nav>
+        </div>
+
+        <section class="py-5">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-8 mx-auto text-center">
+                        <h1 class="display-4 fw-bold mb-4 fade-in">
+                            <i class="fas fa-server text-success me-3"></i>Backend Development
+                        </h1>
+                        <p class="lead text-muted fade-in">
+                            Building robust server-side applications and APIs that power modern web experiences
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-4">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-10 mx-auto">
+                        <div class="card border-0 shadow-sm fade-in">
+                            <div class="card-body p-5">
+                                <h2 class="h3 fw-bold mb-4">What is Backend Development?</h2>
+                                <p class="mb-4">
+                                    Backend development, also known as server-side development, focuses on the server-side 
+                                    logic, databases, and architecture that power web applications. Backend developers work 
+                                    behind the scenes to ensure that everything on the client-side works properly.
+                                </p>
+                                
+                                <p class="mb-4">
+                                    The backend is responsible for server logic, database interactions, user authentication, 
+                                    server configuration, and API development. It handles data processing, storage, and 
+                                    retrieval, ensuring that the frontend receives the information it needs to display to users.
+                                </p>
+
+                                <div class="row g-4 mt-4">
+                                    <div class="col-md-4 text-center">
+                                        <i class="fas fa-database fa-3x text-primary mb-3"></i>
+                                        <h5>Data Management</h5>
+                                        <p class="text-muted">Storing, retrieving, and managing application data</p>
+                                    </div>
+                                    <div class="col-md-4 text-center">
+                                        <i class="fas fa-shield-alt fa-3x text-success mb-3"></i>
+                                        <h5>Security</h5>
+                                        <p class="text-muted">Authentication, authorization, and data protection</p>
+                                    </div>
+                                    <div class="col-md-4 text-center">
+                                        <i class="fas fa-cogs fa-3x text-warning mb-3"></i>
+                                        <h5>Business Logic</h5>
+                                        <p class="text-muted">Processing and validating application workflows</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-5 bg-light">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-10 mx-auto">
+                        <h2 class="text-center fw-bold mb-5 fade-in">Backend Technologies</h2>
+                        
+                        <div class="row g-4">
+                            <div class="col-lg-6">
+                                <div class="card h-100 border-0 shadow-sm fade-in">
+                                    <div class="card-body">
+                                        <h4 class="card-title text-success mb-3">
+                                            <i class="fab fa-node-js me-2"></i>Node.js
+                                        </h4>
+                                        <p class="card-text mb-3">
+                                            JavaScript runtime built on Chrome's V8 engine, allowing developers to use 
+                                            JavaScript for server-side development.
+                                        </p>
+                                        <h6 class="fw-bold">Key Features:</h6>
+                                        <ul class="list-unstyled">
+                                            <li><i class="fas fa-check text-success me-2"></i>Event-driven architecture</li>
+                                            <li><i class="fas fa-check text-success me-2"></i>Non-blocking I/O operations</li>
+                                            <li><i class="fas fa-check text-success me-2"></i>Large package ecosystem (npm)</li>
+                                            <li><i class="fas fa-check text-success me-2"></i>Same language as frontend</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="col-lg-6">
+                                <div class="card h-100 border-0 shadow-sm fade-in">
+                                    <div class="card-body">
+                                        <h4 class="card-title text-warning mb-3">
+                                            <i class="fas fa-route me-2"></i>Express.js
+                                        </h4>
+                                        <p class="card-text mb-3">
+                                            Fast, unopinionated web framework for Node.js, providing a robust set of 
+                                            features for web and mobile applications.
+                                        </p>
+                                        <h6 class="fw-bold">Key Features:</h6>
+                                        <ul class="list-unstyled">
+                                            <li><i class="fas fa-check text-success me-2"></i>Minimal and flexible</li>
+                                            <li><i class="fas fa-check text-success me-2"></i>Robust routing system</li>
+                                            <li><i class="fas fa-check text-success me-2"></i>Middleware support</li>
+                                            <li><i class="fas fa-check text-success me-2"></i>Template engine integration</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-5">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-10 mx-auto">
+                        <h2 class="text-center fw-bold mb-5 fade-in">API Development</h2>
+                        
+                        <div class="row g-4">
+                            <div class="col-lg-6">
+                                <div class="card h-100 border-0 shadow-sm fade-in">
+                                    <div class="card-body">
+                                        <h4 class="card-title text-primary mb-3">
+                                            <i class="fas fa-exchange-alt me-2"></i>RESTful APIs
+                                        </h4>
+                                        <p class="card-text mb-3">
+                                            Representational State Transfer (REST) is an architectural style for designing 
+                                            networked applications, using standard HTTP methods.
+                                        </p>
+                                        
+                                        <h6 class="fw-bold">HTTP Methods:</h6>
+                                        <div class="row g-2 mb-3">
+                                            <div class="col-6">
+                                                <span class="badge bg-success w-100">GET - Retrieve</span>
+                                            </div>
+                                            <div class="col-6">
+                                                <span class="badge bg-primary w-100">POST - Create</span>
+                                            </div>
+                                            <div class="col-6">
+                                                <span class="badge bg-warning text-dark w-100">PUT - Update</span>
+                                            </div>
+                                            <div class="col-6">
+                                                <span class="badge bg-danger w-100">DELETE - Remove</span>
+                                            </div>
+                                        </div>
+                                        
+                                        <h6 class="fw-bold">Example API Endpoint:</h6>
+                                        <pre class="bg-light p-3 rounded"><code>GET /api/users/123
+POST /api/users
+PUT /api/users/123
+DELETE /api/users/123</code></pre>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="col-lg-6">
+                                <div class="card h-100 border-0 shadow-sm fade-in">
+                                    <div class="card-body">
+                                        <h4 class="card-title text-info mb-3">
+                                            <i class="fas fa-project-diagram me-2"></i>GraphQL
+                                        </h4>
+                                        <p class="card-text mb-3">
+                                            A query language and runtime for APIs that allows clients to request exactly 
+                                            the data they need, nothing more, nothing less.
+                                        </p>
+                                        
+                                        <h6 class="fw-bold">Advantages:</h6>
+                                        <ul class="list-unstyled mb-3">
+                                            <li><i class="fas fa-check text-success me-2"></i>Single endpoint</li>
+                                            <li><i class="fas fa-check text-success me-2"></i>Flexible queries</li>
+                                            <li><i class="fas fa-check text-success me-2"></i>Strong type system</li>
+                                            <li><i class="fas fa-check text-success me-2"></i>Real-time subscriptions</li>
+                                        </ul>
+                                        
+                                        <h6 class="fw-bold">Example Query:</h6>
+                                        <pre class="bg-light p-3 rounded"><code>query {
+  user(id: "123") {
+    name
+    email
+    posts {
+      title
+      content
+    }
+  }
+}</code></pre>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-5 bg-light">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-10 mx-auto">
+                        <div class="card border-0 shadow-sm fade-in">
+                            <div class="card-body p-5">
+                                <h2 class="h3 fw-bold mb-4 text-center">Express.js API Example</h2>
+                                <p class="text-center text-muted mb-4">
+                                    A simple RESTful API for managing users with Express.js
+                                </p>
+                                
+                                <pre class="bg-dark text-light p-4 rounded"><code>const express = require('express');
+const app = express();
+const port = 3000;
+
+// Middleware
+app.use(express.json());
+
+// Sample data
+let users = [
+  { id: 1, name: 'Ravi Pandey', email: 'ravi@example.com' },
+  { id: 2, name: 'John Doe', email: 'john@example.com' }
+];
+
+// GET all users
+app.get('/api/users', (req, res) => {
+  res.json(users);
+});
+
+// GET user by ID
+app.get('/api/users/:id', (req, res) => {
+  const user = users.find(u => u.id === parseInt(req.params.id));
+  if (!user) {
+    return res.status(404).json({ error: 'User not found' });
+  }
+  res.json(user);
+});
+
+// POST create new user
+app.post('/api/users', (req, res) => {
+  const { name, email } = req.body;
+  
+  if (!name || !email) {
+    return res.status(400).json({ error: 'Name and email required' });
+  }
+  
+  const newUser = {
+    id: users.length + 1,
+    name,
+    email
+  };
+  
+  users.push(newUser);
+  res.status(201).json(newUser);
+});
+
+// PUT update user
+app.put('/api/users/:id', (req, res) => {
+  const user = users.find(u => u.id === parseInt(req.params.id));
+  if (!user) {
+    return res.status(404).json({ error: 'User not found' });
+  }
+  
+  const { name, email } = req.body;
+  if (name) user.name = name;
+  if (email) user.email = email;
+  
+  res.json(user);
+});
+
+// DELETE user
+app.delete('/api/users/:id', (req, res) => {
+  const userIndex = users.findIndex(u => u.id === parseInt(req.params.id));
+  if (userIndex === -1) {
+    return res.status(404).json({ error: 'User not found' });
+  }
+  
+  users.splice(userIndex, 1);
+  res.status(204).send();
+});
+
+// Start server
+app.listen(port, () => {
+  console.log(`Server running at http://localhost:${port}`);
+});</code></pre>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-5">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-10 mx-auto">
+                        <h2 class="text-center fw-bold mb-5 fade-in">Authentication & Security</h2>
+                        
+                        <div class="row g-4">
+                            <div class="col-lg-4">
+                                <div class="card h-100 border-0 shadow-sm fade-in">
+                                    <div class="card-body text-center">
+                                        <i class="fas fa-key fa-3x text-primary mb-3"></i>
+                                        <h5>JWT Authentication</h5>
+                                        <p class="card-text">
+                                            JSON Web Tokens provide a secure way to transmit information between parties 
+                                            and implement stateless authentication.
+                                        </p>
+                                        <div class="mt-3">
+                                            <span class="badge bg-light text-dark me-1">Stateless</span>
+                                            <span class="badge bg-light text-dark me-1">Secure</span>
+                                            <span class="badge bg-light text-dark">Scalable</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="col-lg-4">
+                                <div class="card h-100 border-0 shadow-sm fade-in">
+                                    <div class="card-body text-center">
+                                        <i class="fas fa-lock fa-3x text-success mb-3"></i>
+                                        <h5>Password Hashing</h5>
+                                        <p class="card-text">
+                                            Using bcrypt or similar libraries to securely hash passwords before storing 
+                                            them in the database.
+                                        </p>
+                                        <div class="mt-3">
+                                            <span class="badge bg-light text-dark me-1">bcrypt</span>
+                                            <span class="badge bg-light text-dark me-1">Salt</span>
+                                            <span class="badge bg-light text-dark">Secure</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="col-lg-4">
+                                <div class="card h-100 border-0 shadow-sm fade-in">
+                                    <div class="card-body text-center">
+                                        <i class="fas fa-shield-alt fa-3x text-warning mb-3"></i>
+                                        <h5>Input Validation</h5>
+                                        <p class="card-text">
+                                            Validating and sanitizing user input to prevent security vulnerabilities 
+                                            like SQL injection and XSS attacks.
+                                        </p>
+                                        <div class="mt-3">
+                                            <span class="badge bg-light text-dark me-1">Validation</span>
+                                            <span class="badge bg-light text-dark me-1">Sanitization</span>
+                                            <span class="badge bg-light text-dark">Protection</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-5 bg-light">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-10 mx-auto">
+                        <h2 class="text-center fw-bold mb-5 fade-in">Deployment Strategies</h2>
+                        
+                        <div class="row g-4">
+                            <div class="col-lg-6">
+                                <div class="card h-100 border-0 shadow-sm fade-in">
+                                    <div class="card-body">
+                                        <h4 class="card-title text-info mb-3">
+                                            <i class="fab fa-aws me-2"></i>Cloud Platforms
+                                        </h4>
+                                        <p class="card-text mb-3">
+                                            Deploy applications to cloud platforms for scalability, reliability, and global reach.
+                                        </p>
+                                        
+                                        <h6 class="fw-bold">Popular Platforms:</h6>
+                                        <ul class="list-unstyled">
+                                            <li><i class="fab fa-aws text-warning me-2"></i>Amazon Web Services (AWS)</li>
+                                            <li><i class="fab fa-google text-primary me-2"></i>Google Cloud Platform</li>
+                                            <li><i class="fab fa-microsoft text-info me-2"></i>Microsoft Azure</li>
+                                            <li><i class="fas fa-server text-success me-2"></i>Heroku, Vercel, Netlify</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="col-lg-6">
+                                <div class="card h-100 border-0 shadow-sm fade-in">
+                                    <div class="card-body">
+                                        <h4 class="card-title text-primary mb-3">
+                                            <i class="fab fa-docker me-2"></i>Containerization
+                                        </h4>
+                                        <p class="card-text mb-3">
+                                            Use Docker containers to package applications with their dependencies for 
+                                            consistent deployment across environments.
+                                        </p>
+                                        
+                                        <h6 class="fw-bold">Benefits:</h6>
+                                        <ul class="list-unstyled">
+                                            <li><i class="fas fa-check text-success me-2"></i>Environment consistency</li>
+                                            <li><i class="fas fa-check text-success me-2"></i>Easy scaling</li>
+                                            <li><i class="fas fa-check text-success me-2"></i>Isolation</li>
+                                            <li><i class="fas fa-check text-success me-2"></i>Portability</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 mb-4">
+                    <h5><i class="fas fa-code me-2"></i>Ravi Pandey</h5>
+                    <p class="text-muted">ISMT Butwal | Affiliated with University of Sunderland</p>
+                </div>
+                <div class="col-lg-2 col-md-3 mb-4">
+                    <h6>Technologies</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="../html.html">HTML</a></li>
+                        <li><a href="../css.html">CSS</a></li>
+                        <li><a href="../bootstrap.html">Bootstrap</a></li>
+                        <li><a href="../javascript.html">JavaScript</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2 col-md-3 mb-4">
+                    <h6>Full Stack</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="index.html">Overview</a></li>
+                        <li><a href="frontend.html">Frontend</a></li>
+                        <li><a href="backend.html">Backend</a></li>
+                        <li><a href="databases/index.html">Databases</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2 col-md-3 mb-4">
+                    <h6>Portfolio</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="../about.html">About</a></li>
+                        <li><a href="../contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2 col-md-3 mb-4">
+                    <h6>Resources</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="#" onclick="window.print()">Print Version</a></li>
+                    </ul>
+                </div>
+            </div>
+            <hr class="my-4">
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <p class="text-muted mb-0">&copy; 2024 Ravi Pandey, ISMT Butwal (Affiliated with University of Sunderland)</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <small class="text-muted">Designed for accessibility and performance</small>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <button class="back-to-top" aria-label="Back to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="../assets/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,632 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="MongoDB - Document database for modern applications, MERN stack integration, and NoSQL development">
+    <meta name="keywords" content="MongoDB, document database, MERN stack, NoSQL, collections, BSON, aggregation">
+    <meta name="author" content="Ravi Pandey">
+    
+    <title>MongoDB - Ravi Pandey Portfolio</title>
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../../assets/css/styles.css">
+</head>
+<body>
+    <a href="#main-content" class="sr-only sr-only-focusable">Skip to main content</a>
+    
+    <nav class="navbar navbar-expand-lg navbar-light fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="../../index.html">
+                <i class="fas fa-code me-2"></i>Ravi Pandey
+            </a>
+            
+            <div class="d-flex align-items-center order-lg-3">
+                <button class="theme-toggle me-3" type="button" aria-label="Toggle dark mode">
+                    <i class="fas fa-moon"></i>
+                </button>
+                
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+            </div>
+            
+            <div class="collapse navbar-collapse order-lg-2" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="../../index.html">Home</a></li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle active" href="#" id="fullStackDropdown" role="button" data-bs-toggle="dropdown">Full Stack</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="../index.html">Overview</a></li>
+                            <li><a class="dropdown-item" href="../frontend.html">Frontend</a></li>
+                            <li><a class="dropdown-item" href="../backend.html">Backend</a></li>
+                            <li class="dropdown-divider"></li>
+                            <li class="dropdown-submenu">
+                                <a class="dropdown-item dropdown-toggle active" href="index.html">Databases</a>
+                                <ul class="dropdown-menu">
+                                    <li><a class="dropdown-item" href="index.html">Overview</a></li>
+                                    <li><a class="dropdown-item" href="sql.html">SQL</a></li>
+                                    <li><a class="dropdown-item" href="nosql.html">NoSQL</a></li>
+                                    <li><a class="dropdown-item active" href="mongodb.html">MongoDB</a></li>
+                                    <li><a class="dropdown-item" href="postgresql.html">PostgreSQL</a></li>
+                                    <li><a class="dropdown-item" href="mysql.html">MySQL</a></li>
+                                    <li><a class="dropdown-item" href="oracle.html">Oracle</a></li>
+                                    <li><a class="dropdown-item" href="firebase.html">Firebase</a></li>
+                                </ul>
+                            </li>
+                        </ul>
+                    </li>
+                    <li class="nav-item"><a class="nav-link" href="../../html.html">HTML</a></li>
+                    <li class="nav-item"><a class="nav-link" href="../../css.html">CSS</a></li>
+                    <li class="nav-item"><a class="nav-link" href="../../bootstrap.html">Bootstrap</a></li>
+                    <li class="nav-item"><a class="nav-link" href="../../javascript.html">JavaScript</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main id="main-content" class="pt-5">
+        <div class="container mt-4">
+            <nav aria-label="breadcrumb">
+                <ol class="breadcrumb">
+                    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+                    <li class="breadcrumb-item"><a href="../index.html">Full Stack</a></li>
+                    <li class="breadcrumb-item"><a href="index.html">Databases</a></li>
+                    <li class="breadcrumb-item active" aria-current="page">MongoDB</li>
+                </ol>
+            </nav>
+        </div>
+
+        <section class="py-5">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-8 mx-auto text-center">
+                        <h1 class="display-4 fw-bold mb-4 fade-in">
+                            <i class="fas fa-leaf text-success me-3"></i>MongoDB
+                        </h1>
+                        <p class="lead text-muted fade-in">
+                            The document database for modern applications and MERN stack development
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-4">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-10 mx-auto">
+                        <div class="card border-0 shadow-sm fade-in">
+                            <div class="card-body p-5">
+                                <h2 class="h3 fw-bold mb-4">What is MongoDB?</h2>
+                                <p class="mb-4">
+                                    MongoDB is a document-oriented NoSQL database that stores data in flexible, JSON-like 
+                                    documents called BSON (Binary JSON). Unlike traditional relational databases, MongoDB 
+                                    doesn't require a predefined schema, making it ideal for applications with evolving 
+                                    data requirements and rapid development cycles.
+                                </p>
+                                
+                                <p class="mb-4">
+                                    As the "M" in the MERN stack (MongoDB, Express.js, React, Node.js), MongoDB integrates 
+                                    seamlessly with JavaScript applications. It's designed to handle large volumes of data, 
+                                    provide high performance, and scale horizontally across multiple servers.
+                                </p>
+
+                                <div class="row g-4 mt-4">
+                                    <div class="col-md-3 text-center">
+                                        <i class="fas fa-file-alt fa-3x text-success mb-3"></i>
+                                        <h6>Document-Based</h6>
+                                        <p class="text-muted small">JSON-like documents</p>
+                                    </div>
+                                    <div class="col-md-3 text-center">
+                                        <i class="fas fa-expand-arrows-alt fa-3x text-primary mb-3"></i>
+                                        <h6>Flexible Schema</h6>
+                                        <p class="text-muted small">Dynamic structure</p>
+                                    </div>
+                                    <div class="col-md-3 text-center">
+                                        <i class="fas fa-layer-group fa-3x text-warning mb-3"></i>
+                                        <h6>Horizontal Scale</h6>
+                                        <p class="text-muted small">Built-in sharding</p>
+                                    </div>
+                                    <div class="col-md-3 text-center">
+                                        <i class="fas fa-search fa-3x text-info mb-3"></i>
+                                        <h6>Rich Queries</h6>
+                                        <p class="text-muted small">Powerful indexing</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-5 bg-light">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-10 mx-auto">
+                        <h2 class="text-center fw-bold mb-5 fade-in">Documents and Collections</h2>
+                        
+                        <div class="row g-4">
+                            <div class="col-lg-6">
+                                <div class="card h-100 border-0 shadow-sm fade-in">
+                                    <div class="card-body">
+                                        <h4 class="card-title text-success mb-3">
+                                            <i class="fas fa-file-alt me-2"></i>Documents
+                                        </h4>
+                                        <p class="card-text mb-3">
+                                            Documents are the basic unit of data in MongoDB, similar to rows in relational 
+                                            databases. They're stored in BSON format and can contain nested objects and arrays.
+                                        </p>
+                                        
+                                        <h6 class="fw-bold">Document Example:</h6>
+                                        <pre class="bg-light p-3 rounded"><code>{
+  "_id": ObjectId("..."),
+  "name": "Ravi Pandey",
+  "email": "ravi@example.com",
+  "age": 22,
+  "education": {
+    "institution": "ISMT Butwal",
+    "affiliation": "University of Sunderland"
+  },
+  "skills": ["JavaScript", "Node.js", "MongoDB"],
+  "isActive": true,
+  "createdAt": ISODate("2024-01-15T10:30:00Z")
+}</code></pre>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="col-lg-6">
+                                <div class="card h-100 border-0 shadow-sm fade-in">
+                                    <div class="card-body">
+                                        <h4 class="card-title text-primary mb-3">
+                                            <i class="fas fa-folder me-2"></i>Collections
+                                        </h4>
+                                        <p class="card-text mb-3">
+                                            Collections are groups of documents, similar to tables in relational databases. 
+                                            They don't enforce a schema, allowing documents with different structures to coexist.
+                                        </p>
+                                        
+                                        <h6 class="fw-bold">Collection Features:</h6>
+                                        <ul class="list-unstyled mb-3">
+                                            <li><i class="fas fa-check text-success me-2"></i>Schema-less design</li>
+                                            <li><i class="fas fa-check text-success me-2"></i>Dynamic creation</li>
+                                            <li><i class="fas fa-check text-success me-2"></i>Index support</li>
+                                            <li><i class="fas fa-check text-success me-2"></i>Capped collections</li>
+                                        </ul>
+                                        
+                                        <h6 class="fw-bold">Common Collections:</h6>
+                                        <div class="d-flex flex-wrap gap-2">
+                                            <span class="badge bg-primary">users</span>
+                                            <span class="badge bg-success">posts</span>
+                                            <span class="badge bg-warning text-dark">products</span>
+                                            <span class="badge bg-info">orders</span>
+                                            <span class="badge bg-secondary">comments</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-5">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-10 mx-auto">
+                        <h2 class="text-center fw-bold mb-5 fade-in">MongoDB CRUD Operations</h2>
+                        
+                        <div class="row g-4">
+                            <div class="col-lg-6">
+                                <div class="card border-0 shadow-sm fade-in">
+                                    <div class="card-header bg-success text-white">
+                                        <h4 class="mb-0">Create Operations</h4>
+                                    </div>
+                                    <div class="card-body">
+                                        <h6 class="fw-bold">Insert Single Document:</h6>
+                                        <pre class="bg-light p-3 rounded mb-3"><code>db.users.insertOne({
+  name: "Ravi Pandey",
+  email: "ravi@example.com",
+  age: 22,
+  education: {
+    institution: "ISMT Butwal",
+    affiliation: "University of Sunderland"
+  },
+  skills: ["JavaScript", "MongoDB", "React"]
+});</code></pre>
+                                        
+                                        <h6 class="fw-bold">Insert Multiple Documents:</h6>
+                                        <pre class="bg-light p-3 rounded"><code>db.users.insertMany([
+  {
+    name: "John Doe",
+    email: "john@example.com",
+    age: 25
+  },
+  {
+    name: "Jane Smith",
+    email: "jane@example.com",
+    age: 28
+  }
+]);</code></pre>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="col-lg-6">
+                                <div class="card border-0 shadow-sm fade-in">
+                                    <div class="card-header bg-primary text-white">
+                                        <h4 class="mb-0">Read Operations</h4>
+                                    </div>
+                                    <div class="card-body">
+                                        <h6 class="fw-bold">Find Documents:</h6>
+                                        <pre class="bg-light p-3 rounded mb-3"><code>// Find all documents
+db.users.find();
+
+// Find with filter
+db.users.find({age: {$gte: 20}});
+
+// Find one document
+db.users.findOne({email: "ravi@example.com"});
+
+// Find with projection
+db.users.find({}, {name: 1, email: 1, _id: 0});</code></pre>
+                                        
+                                        <h6 class="fw-bold">Query Operators:</h6>
+                                        <div class="bg-light p-3 rounded">
+                                            <code>
+                                                $eq, $ne - Equal, Not equal<br>
+                                                $gt, $gte, $lt, $lte - Comparison<br>
+                                                $in, $nin - In array, Not in array<br>
+                                                $and, $or, $not - Logical operators<br>
+                                                $regex - Pattern matching
+                                            </code>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="col-lg-6">
+                                <div class="card border-0 shadow-sm fade-in">
+                                    <div class="card-header bg-warning text-dark">
+                                        <h4 class="mb-0">Update Operations</h4>
+                                    </div>
+                                    <div class="card-body">
+                                        <h6 class="fw-bold">Update Single Document:</h6>
+                                        <pre class="bg-light p-3 rounded mb-3"><code>db.users.updateOne(
+  {email: "ravi@example.com"},
+  {
+    $set: {age: 23},
+    $push: {skills: "Python"}
+  }
+);</code></pre>
+                                        
+                                        <h6 class="fw-bold">Update Multiple Documents:</h6>
+                                        <pre class="bg-light p-3 rounded mb-3"><code>db.users.updateMany(
+  {"education.institution": "ISMT Butwal"},
+  {$inc: {age: 1}}
+);</code></pre>
+                                        
+                                        <h6 class="fw-bold">Update Operators:</h6>
+                                        <div class="bg-light p-3 rounded">
+                                            <code>
+                                                $set - Set field value<br>
+                                                $inc - Increment numeric value<br>
+                                                $push - Add to array<br>
+                                                $pull - Remove from array<br>
+                                                $unset - Remove field
+                                            </code>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="col-lg-6">
+                                <div class="card border-0 shadow-sm fade-in">
+                                    <div class="card-header bg-danger text-white">
+                                        <h4 class="mb-0">Delete Operations</h4>
+                                    </div>
+                                    <div class="card-body">
+                                        <h6 class="fw-bold">Delete Single Document:</h6>
+                                        <pre class="bg-light p-3 rounded mb-3"><code>db.users.deleteOne({
+  email: "ravi@example.com"
+});</code></pre>
+                                        
+                                        <h6 class="fw-bold">Delete Multiple Documents:</h6>
+                                        <pre class="bg-light p-3 rounded mb-3"><code>db.users.deleteMany({
+  age: {$lt: 18}
+});</code></pre>
+                                        
+                                        <h6 class="fw-bold">Drop Collection:</h6>
+                                        <pre class="bg-light p-3 rounded"><code>// Remove all documents
+db.users.deleteMany({});
+
+// Drop entire collection
+db.users.drop();</code></pre>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-5 bg-light">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-10 mx-auto">
+                        <h2 class="text-center fw-bold mb-5 fade-in">MongoDB in MERN Stack</h2>
+                        
+                        <div class="card border-0 shadow-sm fade-in">
+                            <div class="card-body p-5">
+                                <div class="row g-4">
+                                    <div class="col-lg-6">
+                                        <h4 class="fw-bold mb-3">Node.js Integration</h4>
+                                        <pre class="bg-dark text-light p-4 rounded"><code>const { MongoClient } = require('mongodb');
+
+// Connection
+const client = new MongoClient('mongodb://localhost:27017');
+await client.connect();
+const db = client.db('portfolio');
+const users = db.collection('users');
+
+// Create
+const result = await users.insertOne({
+  name: 'Ravi Pandey',
+  email: 'ravi@example.com',
+  education: {
+    institution: 'ISMT Butwal',
+    affiliation: 'University of Sunderland'
+  }
+});
+
+// Read
+const user = await users.findOne({
+  email: 'ravi@example.com'
+});
+
+// Update
+await users.updateOne(
+  {email: 'ravi@example.com'},
+  {$set: {age: 23}}
+);
+
+// Delete
+await users.deleteOne({email: 'ravi@example.com'});</code></pre>
+                                    </div>
+                                    
+                                    <div class="col-lg-6">
+                                        <h4 class="fw-bold mb-3">Mongoose ODM</h4>
+                                        <pre class="bg-dark text-light p-4 rounded"><code>const mongoose = require('mongoose');
+
+// Schema definition
+const userSchema = new mongoose.Schema({
+  name: {type: String, required: true},
+  email: {type: String, required: true, unique: true},
+  age: {type: Number, min: 0},
+  education: {
+    institution: String,
+    affiliation: String
+  },
+  skills: [String],
+  createdAt: {type: Date, default: Date.now}
+});
+
+// Model
+const User = mongoose.model('User', userSchema);
+
+// Usage
+const user = new User({
+  name: 'Ravi Pandey',
+  email: 'ravi@example.com',
+  age: 22,
+  education: {
+    institution: 'ISMT Butwal',
+    affiliation: 'University of Sunderland'
+  },
+  skills: ['JavaScript', 'MongoDB', 'React']
+});
+
+await user.save();
+
+// Query
+const users = await User.find({age: {$gte: 18}});
+const user = await User.findById(userId);
+await User.findByIdAndUpdate(userId, {age: 23});
+await User.findByIdAndDelete(userId);</code></pre>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-5">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-10 mx-auto">
+                        <h2 class="text-center fw-bold mb-5 fade-in">Advanced MongoDB Features</h2>
+                        
+                        <div class="row g-4">
+                            <div class="col-lg-4">
+                                <div class="card h-100 border-0 shadow-sm text-center fade-in">
+                                    <div class="card-body">
+                                        <i class="fas fa-search fa-3x text-primary mb-3"></i>
+                                        <h5>Indexing</h5>
+                                        <p class="card-text">
+                                            Improve query performance with various index types including single field, 
+                                            compound, text, and geospatial indexes.
+                                        </p>
+                                        <div class="bg-light p-2 rounded">
+                                            <code>db.users.createIndex({email: 1})</code>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="col-lg-4">
+                                <div class="card h-100 border-0 shadow-sm text-center fade-in">
+                                    <div class="card-body">
+                                        <i class="fas fa-project-diagram fa-3x text-success mb-3"></i>
+                                        <h5>Aggregation</h5>
+                                        <p class="card-text">
+                                            Process data with powerful aggregation pipelines for complex data transformations, 
+                                            grouping, and analytics.
+                                        </p>
+                                        <div class="bg-light p-2 rounded">
+                                            <code>db.users.aggregate([{$group: ...}])</code>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="col-lg-4">
+                                <div class="card h-100 border-0 shadow-sm text-center fade-in">
+                                    <div class="card-body">
+                                        <i class="fas fa-layer-group fa-3x text-warning mb-3"></i>
+                                        <h5>Sharding</h5>
+                                        <p class="card-text">
+                                            Distribute data across multiple machines for horizontal scaling and 
+                                            handling large datasets efficiently.
+                                        </p>
+                                        <div class="bg-light p-2 rounded">
+                                            <code>sh.enableSharding("mydb")</code>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-5 bg-light">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-10 mx-auto">
+                        <div class="card border-0 shadow-sm fade-in">
+                            <div class="card-body p-5">
+                                <h2 class="h3 fw-bold mb-4 text-center">Aggregation Pipeline Example</h2>
+                                
+                                <pre class="bg-dark text-light p-4 rounded"><code>// Complex aggregation for user analytics
+db.users.aggregate([
+  // Stage 1: Match active users from ISMT Butwal
+  {
+    $match: {
+      isActive: true,
+      "education.institution": "ISMT Butwal"
+    }
+  },
+  
+  // Stage 2: Group by affiliation and calculate stats
+  {
+    $group: {
+      _id: "$education.affiliation",
+      totalUsers: { $sum: 1 },
+      averageAge: { $avg: "$age" },
+      skillsCount: { $sum: { $size: "$skills" } },
+      users: { $push: "$name" }
+    }
+  },
+  
+  // Stage 3: Sort by total users descending
+  {
+    $sort: { totalUsers: -1 }
+  },
+  
+  // Stage 4: Add computed fields
+  {
+    $addFields: {
+      averageSkillsPerUser: {
+        $divide: ["$skillsCount", "$totalUsers"]
+      }
+    }
+  },
+  
+  // Stage 5: Project final output
+  {
+    $project: {
+      affiliation: "$_id",
+      totalUsers: 1,
+      averageAge: { $round: ["$averageAge", 1] },
+      averageSkillsPerUser: { $round: ["$averageSkillsPerUser", 1] },
+      sampleUsers: { $slice: ["$users", 3] },
+      _id: 0
+    }
+  }
+]);</code></pre>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 mb-4">
+                    <h5><i class="fas fa-code me-2"></i>Ravi Pandey</h5>
+                    <p class="text-muted">ISMT Butwal | Affiliated with University of Sunderland</p>
+                </div>
+                <div class="col-lg-2 col-md-3 mb-4">
+                    <h6>Technologies</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="../../html.html">HTML</a></li>
+                        <li><a href="../../css.html">CSS</a></li>
+                        <li><a href="../../bootstrap.html">Bootstrap</a></li>
+                        <li><a href="../../javascript.html">JavaScript</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2 col-md-3 mb-4">
+                    <h6>Databases</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="sql.html">SQL</a></li>
+                        <li><a href="nosql.html">NoSQL</a></li>
+                        <li><a href="mongodb.html">MongoDB</a></li>
+                        <li><a href="postgresql.html">PostgreSQL</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2 col-md-3 mb-4">
+                    <h6>Portfolio</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="../../about.html">About</a></li>
+                        <li><a href="../../contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2 col-md-3 mb-4">
+                    <h6>Resources</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="#" onclick="window.print()">Print Version</a></li>
+                    </ul>
+                </div>
+            </div>
+            <hr class="my-4">
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <p class="text-muted mb-0">&copy; 2024 Ravi Pandey, ISMT Butwal (Affiliated with University of Sunderland)</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <small class="text-muted">Designed for accessibility and performance</small>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <button class="back-to-top" aria-label="Back to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="../../assets/js/main.js"></script>
+</body>
+</html>

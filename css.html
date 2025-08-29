@@ -1,0 +1,575 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Master CSS fundamentals - styling, cascade, specificity, Flexbox, Grid, and responsive design techniques.">
+    <meta name="keywords" content="CSS, CSS3, styling, flexbox, grid, responsive design, web development, frontend">
+    <meta name="author" content="Your Name">
+    
+    <title>CSS - Portfolio</title>
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+    <!-- Skip to main content link -->
+    <a href="#main-content" class="sr-only sr-only-focusable">Skip to main content</a>
+    
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-light fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <i class="fas fa-code me-2"></i>Portfolio
+            </a>
+            
+            <div class="d-flex align-items-center order-lg-3">
+                <button class="theme-toggle me-3" type="button" aria-label="Toggle dark mode">
+                    <i class="fas fa-moon"></i>
+                </button>
+                
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" 
+                        aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+            </div>
+            
+            <div class="collapse navbar-collapse order-lg-2" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="fullStackDropdown" role="button" data-bs-toggle="dropdown">Full Stack</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="full-stack/index.html">Overview</a></li>
+                            <li><a class="dropdown-item" href="full-stack/frontend.html">Frontend</a></li>
+                            <li><a class="dropdown-item" href="full-stack/backend.html">Backend</a></li>
+                            <li class="dropdown-divider"></li>
+                            <li class="dropdown-submenu">
+                                <a class="dropdown-item dropdown-toggle" href="full-stack/databases/index.html">Databases</a>
+                                <ul class="dropdown-menu">
+                                    <li><a class="dropdown-item" href="full-stack/databases/index.html">Overview</a></li>
+                                    <li><a class="dropdown-item" href="full-stack/databases/sql.html">SQL</a></li>
+                                    <li><a class="dropdown-item" href="full-stack/databases/nosql.html">NoSQL</a></li>
+                                    <li><a class="dropdown-item" href="full-stack/databases/mongodb.html">MongoDB</a></li>
+                                    <li><a class="dropdown-item" href="full-stack/databases/postgresql.html">PostgreSQL</a></li>
+                                    <li><a class="dropdown-item" href="full-stack/databases/mysql.html">MySQL</a></li>
+                                    <li><a class="dropdown-item" href="full-stack/databases/oracle.html">Oracle</a></li>
+                                    <li><a class="dropdown-item" href="full-stack/databases/firebase.html">Firebase</a></li>
+                                </ul>
+                            </li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="html.html">HTML</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="css.html">CSS</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="bootstrap.html">Bootstrap</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="javascript.html">JavaScript</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main id="main-content" class="pt-5">
+        <!-- Breadcrumbs -->
+        <div class="container mt-4">
+            <nav aria-label="breadcrumb">
+                <ol class="breadcrumb">
+                    <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+                    <li class="breadcrumb-item active" aria-current="page">CSS</li>
+                </ol>
+            </nav>
+        </div>
+
+        <!-- Header Section -->
+        <section class="py-5">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-8 mx-auto text-center">
+                        <h1 class="display-4 fw-bold mb-4 fade-in">
+                            <i class="fab fa-css3-alt text-primary me-3"></i>
+                            CSS - Cascading Style Sheets
+                        </h1>
+                        <p class="lead text-muted fade-in">
+                            Bringing web pages to life with beautiful, responsive, and interactive styling
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CSS Fundamentals -->
+        <section class="py-4">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-10 mx-auto">
+                        <div class="card border-0 shadow-sm fade-in">
+                            <div class="card-body p-5">
+                                <h2 class="h3 fw-bold mb-4">CSS Styling Fundamentals</h2>
+                                <p class="mb-4">
+                                    CSS (Cascading Style Sheets) is the language used to style HTML documents. It controls 
+                                    the presentation, layout, and visual appearance of web pages, separating content from design.
+                                </p>
+                                
+                                <h4 class="fw-bold mb-3">CSS Syntax and Selectors</h4>
+                                <div class="row">
+                                    <div class="col-lg-6">
+                                        <pre class="bg-light p-3 rounded"><code>/* Element Selector */
+h1 {
+    color: #2563eb;
+    font-size: 2rem;
+    font-weight: bold;
+}
+
+/* Class Selector */
+.card {
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+/* ID Selector */
+#header {
+    background: linear-gradient(45deg, #blue, #purple);
+}</code></pre>
+                                    </div>
+                                    <div class="col-lg-6">
+                                        <h5 class="fw-bold">Selector Types:</h5>
+                                        <ul>
+                                            <li><code>element</code> - Targets HTML elements</li>
+                                            <li><code>.class</code> - Targets class attributes</li>
+                                            <li><code>#id</code> - Targets ID attributes</li>
+                                            <li><code>[attribute]</code> - Targets attributes</li>
+                                            <li><code>:pseudo-class</code> - Special states</li>
+                                            <li><code>::pseudo-element</code> - Virtual elements</li>
+                                        </ul>
+                                        
+                                        <h5 class="fw-bold mt-3">Combinators:</h5>
+                                        <ul>
+                                            <li><code>A B</code> - Descendant selector</li>
+                                            <li><code>A > B</code> - Child selector</li>
+                                            <li><code>A + B</code> - Adjacent sibling</li>
+                                            <li><code>A ~ B</code> - General sibling</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Cascade and Specificity -->
+        <section class="py-5 bg-light">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-10 mx-auto">
+                        <h2 class="text-center fw-bold mb-5 fade-in">The Cascade and Specificity</h2>
+                        
+                        <div class="row g-4">
+                            <div class="col-lg-6">
+                                <div class="card h-100 border-0 shadow-sm fade-in">
+                                    <div class="card-body">
+                                        <h4 class="card-title text-primary">
+                                            <i class="fas fa-layer-group me-2"></i>The Cascade
+                                        </h4>
+                                        <p class="card-text">
+                                            The cascade determines which CSS rules apply when multiple rules target the same element.
+                                        </p>
+                                        
+                                        <h5 class="fw-bold">Cascade Order (highest to lowest):</h5>
+                                        <ol>
+                                            <li><strong>Importance</strong> - <code>!important</code> declarations</li>
+                                            <li><strong>Origin</strong> - Author > User > Browser</li>
+                                            <li><strong>Specificity</strong> - More specific selectors win</li>
+                                            <li><strong>Source Order</strong> - Later rules override earlier ones</li>
+                                        </ol>
+                                        
+                                        <div class="alert alert-warning">
+                                            <small><strong>Tip:</strong> Avoid <code>!important</code> when possible. Use specificity and source order instead.</small>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="col-lg-6">
+                                <div class="card h-100 border-0 shadow-sm fade-in">
+                                    <div class="card-body">
+                                        <h4 class="card-title text-success">
+                                            <i class="fas fa-calculator me-2"></i>Specificity
+                                        </h4>
+                                        <p class="card-text">
+                                            Specificity is calculated as a four-part value that determines which rule takes precedence.
+                                        </p>
+                                        
+                                        <h5 class="fw-bold">Specificity Values:</h5>
+                                        <div class="bg-light p-3 rounded mb-3">
+                                            <code>
+                                                Inline styles: 1,0,0,0<br>
+                                                IDs: 0,1,0,0<br>
+                                                Classes/Attributes/Pseudo-classes: 0,0,1,0<br>
+                                                Elements/Pseudo-elements: 0,0,0,1
+                                            </code>
+                                        </div>
+                                        
+                                        <h6 class="fw-bold">Examples:</h6>
+                                        <ul class="small">
+                                            <li><code>#nav .menu li</code> = 0,1,1,1</li>
+                                            <li><code>.card.featured</code> = 0,0,2,0</li>
+                                            <li><code>div p</code> = 0,0,0,2</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Flexbox Section -->
+        <section class="py-5">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-10 mx-auto">
+                        <h2 class="text-center fw-bold mb-5 fade-in">CSS Flexbox</h2>
+                        
+                        <div class="card border-0 shadow-sm fade-in">
+                            <div class="card-body p-5">
+                                <p class="lead mb-4">
+                                    Flexbox is a one-dimensional layout method for arranging items in rows or columns. 
+                                    It provides efficient ways to distribute space and align items.
+                                </p>
+                                
+                                <div class="row g-4">
+                                    <div class="col-lg-6">
+                                        <h4 class="fw-bold mb-3">Flex Container Properties</h4>
+                                        <pre class="bg-light p-3 rounded"><code>.flex-container {
+    display: flex;
+    flex-direction: row | column;
+    flex-wrap: nowrap | wrap;
+    justify-content: flex-start | center | space-between;
+    align-items: stretch | center | flex-start;
+    align-content: stretch | center | space-around;
+    gap: 1rem;
+}</code></pre>
+                                    </div>
+                                    
+                                    <div class="col-lg-6">
+                                        <h4 class="fw-bold mb-3">Flex Item Properties</h4>
+                                        <pre class="bg-light p-3 rounded"><code>.flex-item {
+    flex-grow: 1;
+    flex-shrink: 1;
+    flex-basis: auto;
+    /* Shorthand: */
+    flex: 1 1 auto;
+    
+    align-self: auto | center | flex-start;
+    order: 2;
+}</code></pre>
+                                    </div>
+                                </div>
+
+                                <!-- Interactive Flexbox Demo -->
+                                <div class="mt-4">
+                                    <h4 class="fw-bold mb-3">Flexbox Demo</h4>
+                                    <div class="bg-light p-4 rounded">
+                                        <div style="display: flex; gap: 1rem; padding: 1rem; background: #e2e8f0; border-radius: 0.5rem;">
+                                            <div style="background: #3b82f6; color: white; padding: 1rem; border-radius: 0.25rem; flex: 1;">Item 1</div>
+                                            <div style="background: #10b981; color: white; padding: 1rem; border-radius: 0.25rem; flex: 2;">Item 2 (flex: 2)</div>
+                                            <div style="background: #f59e0b; color: white; padding: 1rem; border-radius: 0.25rem; flex: 1;">Item 3</div>
+                                        </div>
+                                        <p class="small text-muted mt-2">This demo shows three flex items with different flex values.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CSS Grid Section -->
+        <section class="py-5 bg-light">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-10 mx-auto">
+                        <h2 class="text-center fw-bold mb-5 fade-in">CSS Grid</h2>
+                        
+                        <div class="card border-0 shadow-sm fade-in">
+                            <div class="card-body p-5">
+                                <p class="lead mb-4">
+                                    CSS Grid is a two-dimensional layout system that allows you to create complex layouts 
+                                    with rows and columns simultaneously.
+                                </p>
+                                
+                                <div class="row g-4">
+                                    <div class="col-lg-6">
+                                        <h4 class="fw-bold mb-3">Grid Container</h4>
+                                        <pre class="bg-light p-3 rounded"><code>.grid-container {
+    display: grid;
+    grid-template-columns: 1fr 2fr 1fr;
+    grid-template-rows: auto 1fr auto;
+    gap: 1rem;
+    
+    /* Named grid lines */
+    grid-template-areas:
+        "header header header"
+        "sidebar main aside"
+        "footer footer footer";
+}</code></pre>
+                                    </div>
+                                    
+                                    <div class="col-lg-6">
+                                        <h4 class="fw-bold mb-3">Grid Items</h4>
+                                        <pre class="bg-light p-3 rounded"><code>.grid-item {
+    grid-column: 1 / 3;
+    grid-row: 2 / 4;
+    
+    /* Or using areas */
+    grid-area: header;
+    
+    /* Alignment */
+    justify-self: center;
+    align-self: start;
+}</code></pre>
+                                    </div>
+                                </div>
+
+                                <!-- Grid Demo -->
+                                <div class="mt-4">
+                                    <h4 class="fw-bold mb-3">Grid Layout Demo</h4>
+                                    <div class="bg-light p-4 rounded">
+                                        <div style="display: grid; grid-template-columns: 1fr 2fr 1fr; grid-template-rows: auto 1fr auto; gap: 0.5rem; min-height: 200px;">
+                                            <div style="background: #3b82f6; color: white; padding: 0.5rem; border-radius: 0.25rem; grid-column: 1 / 4; text-align: center;">Header</div>
+                                            <div style="background: #10b981; color: white; padding: 0.5rem; border-radius: 0.25rem;">Sidebar</div>
+                                            <div style="background: #f59e0b; color: white; padding: 0.5rem; border-radius: 0.25rem;">Main Content</div>
+                                            <div style="background: #ef4444; color: white; padding: 0.5rem; border-radius: 0.25rem;">Aside</div>
+                                            <div style="background: #6b7280; color: white; padding: 0.5rem; border-radius: 0.25rem; grid-column: 1 / 4; text-align: center;">Footer</div>
+                                        </div>
+                                        <p class="small text-muted mt-2">This demo shows a classic web layout using CSS Grid.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Responsive Design -->
+        <section class="py-5">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-10 mx-auto">
+                        <h2 class="text-center fw-bold mb-5 fade-in">Responsive Design</h2>
+                        
+                        <div class="row g-4">
+                            <div class="col-lg-6">
+                                <div class="card h-100 border-0 shadow-sm fade-in">
+                                    <div class="card-body">
+                                        <h4 class="card-title text-primary">
+                                            <i class="fas fa-mobile-alt me-2"></i>Media Queries
+                                        </h4>
+                                        <p class="card-text">
+                                            Media queries allow you to apply CSS rules based on device characteristics 
+                                            like screen size, orientation, and resolution.
+                                        </p>
+                                        
+                                        <pre class="bg-light p-3 rounded"><code>/* Mobile First Approach */
+.container {
+    width: 100%;
+    padding: 1rem;
+}
+
+/* Tablet */
+@media (min-width: 768px) {
+    .container {
+        max-width: 750px;
+        margin: 0 auto;
+    }
+}
+
+/* Desktop */
+@media (min-width: 1024px) {
+    .container {
+        max-width: 1200px;
+        padding: 2rem;
+    }
+}</code></pre>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="col-lg-6">
+                                <div class="card h-100 border-0 shadow-sm fade-in">
+                                    <div class="card-body">
+                                        <h4 class="card-title text-success">
+                                            <i class="fas fa-expand-arrows-alt me-2"></i>Flexible Units
+                                        </h4>
+                                        <p class="card-text">
+                                            Use relative units and flexible sizing to create layouts that adapt 
+                                            to different screen sizes and user preferences.
+                                        </p>
+                                        
+                                        <h5 class="fw-bold">Relative Units:</h5>
+                                        <ul class="small">
+                                            <li><code>%</code> - Percentage of parent</li>
+                                            <li><code>em</code> - Relative to font size</li>
+                                            <li><code>rem</code> - Relative to root font size</li>
+                                            <li><code>vw/vh</code> - Viewport width/height</li>
+                                            <li><code>vmin/vmax</code> - Viewport minimum/maximum</li>
+                                            <li><code>fr</code> - Grid fractional unit</li>
+                                        </ul>
+                                        
+                                        <div class="alert alert-info">
+                                            <small><strong>Tip:</strong> Use <code>rem</code> for spacing and <code>em</code> for component-based sizing.</small>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Card Layout Example -->
+                        <div class="card border-0 shadow-sm mt-4 fade-in">
+                            <div class="card-body">
+                                <h4 class="fw-bold mb-3">Responsive Card Layout Example</h4>
+                                <div class="row">
+                                    <div class="col-lg-6">
+                                        <pre class="bg-light p-3 rounded"><code>.card-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 1.5rem;
+    padding: 1rem;
+}
+
+.card {
+    background: white;
+    border-radius: 0.5rem;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    transition: transform 0.2s ease;
+}
+
+.card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.15);
+}
+
+.card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}</code></pre>
+                                    </div>
+                                    <div class="col-lg-6">
+                                        <h5 class="fw-bold">Key Techniques:</h5>
+                                        <ul>
+                                            <li><strong>Auto-fit/Auto-fill:</strong> Responsive grid columns</li>
+                                            <li><strong>Minmax():</strong> Flexible sizing with constraints</li>
+                                            <li><strong>Object-fit:</strong> Image scaling control</li>
+                                            <li><strong>Clamp():</strong> Responsive typography</li>
+                                            <li><strong>Aspect-ratio:</strong> Maintain proportions</li>
+                                        </ul>
+                                        
+                                        <h5 class="fw-bold mt-3">Modern CSS Functions:</h5>
+                                        <div class="bg-light p-3 rounded">
+                                            <code>
+                                                font-size: clamp(1rem, 4vw, 2rem);<br>
+                                                width: min(90%, 1200px);<br>
+                                                height: max(200px, 20vh);<br>
+                                                aspect-ratio: 16 / 9;
+                                            </code>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 mb-4">
+                    <h5><i class="fas fa-code me-2"></i>Portfolio</h5>
+                    <p class="text-muted">
+                        A comprehensive showcase of full stack development skills and modern web technologies.
+                    </p>
+                </div>
+                <div class="col-lg-2 col-md-3 mb-4">
+                    <h6>Technologies</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="html.html">HTML</a></li>
+                        <li><a href="css.html">CSS</a></li>
+                        <li><a href="bootstrap.html">Bootstrap</a></li>
+                        <li><a href="javascript.html">JavaScript</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2 col-md-3 mb-4">
+                    <h6>Backend</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="databases/index.html">Databases</a></li>
+                        <li><a href="databases/mongodb.html">MongoDB</a></li>
+                        <li><a href="full-stack.html">Full Stack</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2 col-md-3 mb-4">
+                    <h6>Portfolio</h6>
+                    <ul class="list-unstyled">
+                    </ul>
+                </div>
+                <div class="col-lg-2 col-md-3 mb-4">
+                    <h6>Resources</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="#" onclick="window.print()">Print Version</a></li>
+                    </ul>
+                </div>
+            </div>
+            <hr class="my-4">
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <p class="text-muted mb-0">
+                        &copy; 2025 Portfolio.
+                    </p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <small class="text-muted">
+                        Designed for accessibility and performance
+                    </small>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" aria-label="Back to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JS -->
+    <script src="assets/js/main.js"></script>
+</body>
+</html>

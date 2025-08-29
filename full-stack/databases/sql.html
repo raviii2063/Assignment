@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="SQL Databases - Relational database management systems, SQL queries, and structured data">
+    <meta name="keywords" content="SQL, relational databases, MySQL, PostgreSQL, Oracle, database queries, ACID">
+    <meta name="author" content="Ravi Pandey">
+    
+    <title>SQL Databases - Ravi Pandey Portfolio</title>
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../../assets/css/styles.css">
+</head>
+<body>
+    <a href="#main-content" class="sr-only sr-only-focusable">Skip to main content</a>
+    
+    <nav class="navbar navbar-expand-lg navbar-light fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="../../index.html">
+                <i class="fas fa-code me-2"></i>Ravi Pandey
+            </a>
+            
+            <div class="d-flex align-items-center order-lg-3">
+                <button class="theme-toggle me-3" type="button" aria-label="Toggle dark mode">
+                    <i class="fas fa-moon"></i>
+                </button>
+                
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+            </div>
+            
+            <div class="collapse navbar-collapse order-lg-2" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="../../index.html">Home</a></li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle active" href="#" id="fullStackDropdown" role="button" data-bs-toggle="dropdown">Full Stack</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="../index.html">Overview</a></li>
+                            <li><a class="dropdown-item" href="../frontend.html">Frontend</a></li>
+                            <li><a class="dropdown-item" href="../backend.html">Backend</a></li>
+                            <li class="dropdown-divider"></li>
+                            <li class="dropdown-submenu">
+                                <a class="dropdown-item dropdown-toggle active" href="index.html">Databases</a>
+                                <ul class="dropdown-menu">
+                                    <li><a class="dropdown-item" href="index.html">Overview</a></li>
+                                    <li><a class="dropdown-item active" href="sql.html">SQL</a></li>
+                                    <li><a class="dropdown-item" href="nosql.html">NoSQL</a></li>
+                                    <li><a class="dropdown-item" href="mongodb.html">MongoDB</a></li>
+                                    <li><a class="dropdown-item" href="postgresql.html">PostgreSQL</a></li>
+                                    <li><a class="dropdown-item" href="mysql.html">MySQL</a></li>
+                                    <li><a class="dropdown-item" href="oracle.html">Oracle</a></li>
+                                    <li><a class="dropdown-item" href="firebase.html">Firebase</a></li>
+                                </ul>
+                            </li>
+                        </ul>
+                    </li>
+                    <li class="nav-item"><a class="nav-link" href="../../html.html">HTML</a></li>
+                    <li class="nav-item"><a class="nav-link" href="../../css.html">CSS</a></li>
+                    <li class="nav-item"><a class="nav-link" href="../../bootstrap.html">Bootstrap</a></li>
+                    <li class="nav-item"><a class="nav-link" href="../../javascript.html">JavaScript</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main id="main-content" class="pt-5">
+        <div class="container mt-4">
+            <nav aria-label="breadcrumb">
+                <ol class="breadcrumb">
+                    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+                    <li class="breadcrumb-item"><a href="../index.html">Full Stack</a></li>
+                    <li class="breadcrumb-item"><a href="index.html">Databases</a></li>
+                    <li class="breadcrumb-item active" aria-current="page">SQL</li>
+                </ol>
+            </nav>
+        </div>
+
+        <section class="py-5">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-8 mx-auto text-center">
+                        <h1 class="display-4 fw-bold mb-4 fade-in">
+                            <i class="fas fa-table text-primary me-3"></i>SQL Databases
+                        </h1>
+                        <p class="lead text-muted fade-in">
+                            Structured Query Language and relational database management systems
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-4">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-10 mx-auto">
+                        <div class="card border-0 shadow-sm fade-in">
+                            <div class="card-body p-5">
+                                <h2 class="h3 fw-bold mb-4">What is SQL?</h2>
+                                <p class="mb-4">
+                                    Structured Query Language (SQL) is a standardized programming language designed for managing 
+                                    and manipulating relational databases. SQL databases organize data into tables with rows and 
+                                    columns, establishing relationships between different data entities through foreign keys.
+                                </p>
+                                
+                                <p class="mb-4">
+                                    SQL databases follow the ACID properties (Atomicity, Consistency, Isolation, Durability) 
+                                    to ensure data integrity and reliability. They use a predefined schema that defines the 
+                                    structure of data before it can be stored, making them ideal for applications requiring 
+                                    complex relationships and transactions.
+                                </p>
+
+                                <div class="row g-4 mt-4">
+                                    <div class="col-md-3 text-center">
+                                        <i class="fas fa-atom fa-3x text-primary mb-3"></i>
+                                        <h6>Atomicity</h6>
+                                        <p class="text-muted small">All or nothing transactions</p>
+                                    </div>
+                                    <div class="col-md-3 text-center">
+                                        <i class="fas fa-check-circle fa-3x text-success mb-3"></i>
+                                        <h6>Consistency</h6>
+                                        <p class="text-muted small">Data integrity maintained</p>
+                                    </div>
+                                    <div class="col-md-3 text-center">
+                                        <i class="fas fa-lock fa-3x text-warning mb-3"></i>
+                                        <h6>Isolation</h6>
+                                        <p class="text-muted small">Concurrent transaction safety</p>
+                                    </div>
+                                    <div class="col-md-3 text-center">
+                                        <i class="fas fa-shield-alt fa-3x text-info mb-3"></i>
+                                        <h6>Durability</h6>
+                                        <p class="text-muted small">Permanent data storage</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-5 bg-light">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-10 mx-auto">
+                        <h2 class="text-center fw-bold mb-5 fade-in">SQL CRUD Operations</h2>
+                        
+                        <div class="row g-4">
+                            <div class="col-lg-6">
+                                <div class="card h-100 border-0 shadow-sm fade-in">
+                                    <div class="card-header bg-success text-white">
+                                        <h4 class="mb-0">CREATE - Insert Data</h4>
+                                    </div>
+                                    <div class="card-body">
+                                        <h6 class="fw-bold">Create Table:</h6>
+                                        <pre class="bg-light p-3 rounded mb-3"><code>CREATE TABLE users (
+    id INT PRIMARY KEY AUTO_INCREMENT,
+    name VARCHAR(100) NOT NULL,
+    email VARCHAR(100) UNIQUE NOT NULL,
+    age INT,
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);</code></pre>
+                                        
+                                        <h6 class="fw-bold">Insert Records:</h6>
+                                        <pre class="bg-light p-3 rounded"><code>INSERT INTO users (name, email, age) 
+VALUES 
+    ('Ravi Pandey', 'ravi@example.com', 22),
+    ('John Doe', 'john@example.com', 25),
+    ('Jane Smith', 'jane@example.com', 28);</code></pre>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="col-lg-6">
+                                <div class="card h-100 border-0 shadow-sm fade-in">
+                                    <div class="card-header bg-primary text-white">
+                                        <h4 class="mb-0">READ - Select Data</h4>
+                                    </div>
+                                    <div class="card-body">
+                                        <h6 class="fw-bold">Basic Select:</h6>
+                                        <pre class="bg-light p-3 rounded mb-3"><code>-- Select all users
+SELECT * FROM users;
+
+-- Select specific columns
+SELECT name, email FROM users;
+
+-- Select with conditions
+SELECT * FROM users WHERE age > 25;</code></pre>
+                                        
+                                        <h6 class="fw-bold">Advanced Queries:</h6>
+                                        <pre class="bg-light p-3 rounded"><code>-- Order and limit
+SELECT * FROM users 
+ORDER BY age DESC 
+LIMIT 5;
+
+-- Group by and aggregate
+SELECT COUNT(*) as total_users,
+       AVG(age) as average_age
+FROM users;</code></pre>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="col-lg-6">
+                                <div class="card h-100 border-0 shadow-sm fade-in">
+                                    <div class="card-header bg-warning text-dark">
+                                        <h4 class="mb-0">UPDATE - Modify Data</h4>
+                                    </div>
+                                    <div class="card-body">
+                                        <h6 class="fw-bold">Update Single Record:</h6>
+                                        <pre class="bg-light p-3 rounded mb-3"><code>UPDATE users 
+SET age = 23, email = 'ravi.new@example.com'
+WHERE name = 'Ravi Pandey';</code></pre>
+                                        
+                                        <h6 class="fw-bold">Update Multiple Records:</h6>
+                                        <pre class="bg-light p-3 rounded"><code>-- Increment age for all users
+UPDATE users 
+SET age = age + 1;
+
+-- Update with conditions
+UPDATE users 
+SET age = 30 
+WHERE age IS NULL;</code></pre>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="col-lg-6">
+                                <div class="card h-100 border-0 shadow-sm fade-in">
+                                    <div class="card-header bg-danger text-white">
+                                        <h4 class="mb-0">DELETE - Remove Data</h4>
+                                    </div>
+                                    <div class="card-body">
+                                        <h6 class="fw-bold">Delete Specific Records:</h6>
+                                        <pre class="bg-light p-3 rounded mb-3"><code>-- Delete by condition
+DELETE FROM users 
+WHERE age < 18;
+
+-- Delete specific user
+DELETE FROM users 
+WHERE email = 'john@example.com';</code></pre>
+                                        
+                                        <h6 class="fw-bold">Delete All Records:</h6>
+                                        <pre class="bg-light p-3 rounded"><code>-- Remove all data (keep structure)
+DELETE FROM users;
+
+-- Drop entire table
+DROP TABLE users;</code></pre>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-5">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-10 mx-auto">
+                        <h2 class="text-center fw-bold mb-5 fade-in">Popular SQL Databases</h2>
+                        
+                        <div class="row g-4">
+                            <div class="col-lg-4">
+                                <div class="card h-100 border-0 shadow-sm fade-in">
+                                    <div class="card-body text-center">
+                                        <i class="fas fa-database fa-3x text-info mb-3"></i>
+                                        <h5><a href="mysql.html" class="text-decoration-none">MySQL</a></h5>
+                                        <p class="card-text">
+                                            World's most popular open-source relational database. Widely used in web 
+                                            applications and part of the LAMP stack.
+                                        </p>
+                                        <div class="mt-3">
+                                            <span class="badge bg-light text-dark me-1">Open Source</span>
+                                            <span class="badge bg-light text-dark me-1">Fast</span>
+                                            <span class="badge bg-light text-dark">Reliable</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="col-lg-4">
+                                <div class="card h-100 border-0 shadow-sm fade-in">
+                                    <div class="card-body text-center">
+                                        <i class="fas fa-elephant fa-3x text-primary mb-3"></i>
+                                        <h5><a href="postgresql.html" class="text-decoration-none">PostgreSQL</a></h5>
+                                        <p class="card-text">
+                                            Advanced open-source relational database with powerful features like JSON 
+                                            support, full-text search, and extensibility.
+                                        </p>
+                                        <div class="mt-3">
+                                            <span class="badge bg-light text-dark me-1">Advanced</span>
+                                            <span class="badge bg-light text-dark me-1">Extensible</span>
+                                            <span class="badge bg-light text-dark">Standards</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="col-lg-4">
+                                <div class="card h-100 border-0 shadow-sm fade-in">
+                                    <div class="card-body text-center">
+                                        <i class="fas fa-building fa-3x text-warning mb-3"></i>
+                                        <h5><a href="oracle.html" class="text-decoration-none">Oracle Database</a></h5>
+                                        <p class="card-text">
+                                            Enterprise-grade relational database management system with advanced 
+                                            features for large-scale applications.
+                                        </p>
+                                        <div class="mt-3">
+                                            <span class="badge bg-light text-dark me-1">Enterprise</span>
+                                            <span class="badge bg-light text-dark me-1">Scalable</span>
+                                            <span class="badge bg-light text-dark">Robust</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-5 bg-light">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-10 mx-auto">
+                        <div class="card border-0 shadow-sm fade-in">
+                            <div class="card-body p-5">
+                                <h2 class="h3 fw-bold mb-4 text-center">Advanced SQL Concepts</h2>
+                                
+                                <div class="row g-4">
+                                    <div class="col-lg-6">
+                                        <h4 class="fw-bold mb-3">Table Relationships</h4>
+                                        <pre class="bg-dark text-light p-4 rounded"><code>-- One-to-Many Relationship
+CREATE TABLE posts (
+    id INT PRIMARY KEY AUTO_INCREMENT,
+    title VARCHAR(200) NOT NULL,
+    content TEXT,
+    user_id INT,
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+    FOREIGN KEY (user_id) REFERENCES users(id)
+        ON DELETE CASCADE
+);
+
+-- Join Tables
+SELECT u.name, p.title, p.created_at
+FROM users u
+INNER JOIN posts p ON u.id = p.user_id
+WHERE u.age > 20
+ORDER BY p.created_at DESC;</code></pre>
+                                    </div>
+                                    
+                                    <div class="col-lg-6">
+                                        <h4 class="fw-bold mb-3">Indexes and Performance</h4>
+                                        <pre class="bg-dark text-light p-4 rounded"><code>-- Create Indexes for Performance
+CREATE INDEX idx_user_email ON users(email);
+CREATE INDEX idx_post_user_id ON posts(user_id);
+CREATE INDEX idx_post_created ON posts(created_at);
+
+-- Composite Index
+CREATE INDEX idx_user_age_name ON users(age, name);
+
+-- Analyze Query Performance
+EXPLAIN SELECT * FROM users 
+WHERE email = 'ravi@example.com';
+
+-- View Index Usage
+SHOW INDEX FROM users;</code></pre>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-5">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-10 mx-auto">
+                        <h2 class="text-center fw-bold mb-5 fade-in">SQL in Full Stack Development</h2>
+                        
+                        <div class="row g-4">
+                            <div class="col-lg-6">
+                                <div class="card h-100 border-0 shadow-sm fade-in">
+                                    <div class="card-body">
+                                        <h4 class="card-title text-primary mb-3">
+                                            <i class="fas fa-code me-2"></i>ORM Integration
+                                        </h4>
+                                        <p class="card-text mb-3">
+                                            Object-Relational Mapping tools like Sequelize (Node.js) or SQLAlchemy (Python) 
+                                            provide an abstraction layer over SQL databases.
+                                        </p>
+                                        
+                                        <h6 class="fw-bold">Benefits:</h6>
+                                        <ul class="list-unstyled">
+                                            <li><i class="fas fa-check text-success me-2"></i>Database abstraction</li>
+                                            <li><i class="fas fa-check text-success me-2"></i>Migration management</li>
+                                            <li><i class="fas fa-check text-success me-2"></i>Query builder</li>
+                                            <li><i class="fas fa-check text-success me-2"></i>Model relationships</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="col-lg-6">
+                                <div class="card h-100 border-0 shadow-sm fade-in">
+                                    <div class="card-body">
+                                        <h4 class="card-title text-success mb-3">
+                                            <i class="fas fa-shield-alt me-2"></i>Security Best Practices
+                                        </h4>
+                                        <p class="card-text mb-3">
+                                            Protecting SQL databases from common vulnerabilities and ensuring data security.
+                                        </p>
+                                        
+                                        <h6 class="fw-bold">Security Measures:</h6>
+                                        <ul class="list-unstyled">
+                                            <li><i class="fas fa-check text-success me-2"></i>Prepared statements</li>
+                                            <li><i class="fas fa-check text-success me-2"></i>Input validation</li>
+                                            <li><i class="fas fa-check text-success me-2"></i>Least privilege access</li>
+                                            <li><i class="fas fa-check text-success me-2"></i>Regular backups</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 mb-4">
+                    <h5><i class="fas fa-code me-2"></i>Ravi Pandey</h5>
+                    <p class="text-muted">ISMT Butwal | Affiliated with University of Sunderland</p>
+                </div>
+                <div class="col-lg-2 col-md-3 mb-4">
+                    <h6>Technologies</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="../../html.html">HTML</a></li>
+                        <li><a href="../../css.html">CSS</a></li>
+                        <li><a href="../../bootstrap.html">Bootstrap</a></li>
+                        <li><a href="../../javascript.html">JavaScript</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2 col-md-3 mb-4">
+                    <h6>Databases</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="sql.html">SQL</a></li>
+                        <li><a href="nosql.html">NoSQL</a></li>
+                        <li><a href="mongodb.html">MongoDB</a></li>
+                        <li><a href="postgresql.html">PostgreSQL</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2 col-md-3 mb-4">
+                    <h6>Portfolio</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="../../about.html">About</a></li>
+                        <li><a href="../../contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2 col-md-3 mb-4">
+                    <h6>Resources</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="#" onclick="window.print()">Print Version</a></li>
+                    </ul>
+                </div>
+            </div>
+            <hr class="my-4">
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <p class="text-muted mb-0">&copy; 2024 Ravi Pandey, ISMT Butwal (Affiliated with University of Sunderland)</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <small class="text-muted">Designed for accessibility and performance</small>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <button class="back-to-top" aria-label="Back to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="../../assets/js/main.js"></script>
+</body>
+</html>

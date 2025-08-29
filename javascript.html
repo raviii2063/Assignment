@@ -1,0 +1,597 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Master JavaScript fundamentals - variables, DOM manipulation, events, Fetch API, and modern ES6+ features.">
+    <meta name="keywords" content="JavaScript, ES6, DOM, events, fetch API, promises, web development, frontend">
+    <meta name="author" content="Your Name">
+    
+    <title>JavaScript - Portfolio</title>
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+    <a href="#main-content" class="sr-only sr-only-focusable">Skip to main content</a>
+    
+    <nav class="navbar navbar-expand-lg navbar-light fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <i class="fas fa-code me-2"></i>Portfolio
+            </a>
+            
+            <div class="d-flex align-items-center order-lg-3">
+                <button class="theme-toggle me-3" type="button" aria-label="Toggle dark mode">
+                    <i class="fas fa-moon"></i>
+                </button>
+                
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+            </div>
+            
+            <div class="collapse navbar-collapse order-lg-2" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="fullStackDropdown" role="button" data-bs-toggle="dropdown">Full Stack</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="full-stack/index.html">Overview</a></li>
+                            <li><a class="dropdown-item" href="full-stack/frontend.html">Frontend</a></li>
+                            <li><a class="dropdown-item" href="full-stack/backend.html">Backend</a></li>
+                            <li class="dropdown-divider"></li>
+                            <li class="dropdown-submenu">
+                                <a class="dropdown-item dropdown-toggle" href="full-stack/databases/index.html">Databases</a>
+                                <ul class="dropdown-menu">
+                                    <li><a class="dropdown-item" href="full-stack/databases/index.html">Overview</a></li>
+                                    <li><a class="dropdown-item" href="full-stack/databases/sql.html">SQL</a></li>
+                                    <li><a class="dropdown-item" href="full-stack/databases/nosql.html">NoSQL</a></li>
+                                    <li><a class="dropdown-item" href="full-stack/databases/mongodb.html">MongoDB</a></li>
+                                    <li><a class="dropdown-item" href="full-stack/databases/postgresql.html">PostgreSQL</a></li>
+                                    <li><a class="dropdown-item" href="full-stack/databases/mysql.html">MySQL</a></li>
+                                    <li><a class="dropdown-item" href="full-stack/databases/oracle.html">Oracle</a></li>
+                                    <li><a class="dropdown-item" href="full-stack/databases/firebase.html">Firebase</a></li>
+                                </ul>
+                            </li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="html.html">HTML</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="css.html">CSS</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="bootstrap.html">Bootstrap</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="javascript.html">JavaScript</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main id="main-content" class="pt-5">
+        <div class="container mt-4">
+            <nav aria-label="breadcrumb">
+                <ol class="breadcrumb">
+                    <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+                    <li class="breadcrumb-item active" aria-current="page">JavaScript</li>
+                </ol>
+            </nav>
+        </div>
+
+        <section class="py-5">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-8 mx-auto text-center">
+                        <h1 class="display-4 fw-bold mb-4 fade-in">
+                            <i class="fab fa-js-square text-warning me-3"></i>JavaScript
+                        </h1>
+                        <p class="lead text-muted fade-in">
+                            The programming language of the web - bringing interactivity and dynamic behavior to websites
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-4">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-10 mx-auto">
+                        <div class="card border-0 shadow-sm fade-in">
+                            <div class="card-body p-5">
+                                <h2 class="h3 fw-bold mb-4">JavaScript Fundamentals</h2>
+                                <p class="mb-4">
+                                    JavaScript is a versatile programming language that enables interactive web pages. 
+                                    It's an essential part of web applications, alongside HTML and CSS.
+                                </p>
+                                
+                                <div class="row g-4">
+                                    <div class="col-lg-6">
+                                        <h4 class="fw-bold mb-3">Variables and Data Types</h4>
+                                        <pre class="bg-light p-3 rounded"><code>// ES6+ Variable Declarations
+const name = "John Doe";        // Constant
+let age = 25;                   // Block-scoped
+var city = "New York";          // Function-scoped
+
+// Data Types
+const number = 42;              // Number
+const text = "Hello World";     // String
+const isActive = true;          // Boolean
+const items = [1, 2, 3];        // Array
+const user = {                  // Object
+    name: "Alice",
+    age: 30
+};
+const nothing = null;           // Null
+let undefined_var;              // Undefined</code></pre>
+                                    </div>
+                                    
+                                    <div class="col-lg-6">
+                                        <h4 class="fw-bold mb-3">Functions</h4>
+                                        <pre class="bg-light p-3 rounded"><code>// Function Declaration
+function greet(name) {
+    return `Hello, ${name}!`;
+}
+
+// Arrow Function (ES6)
+const greetArrow = (name) => {
+    return `Hello, ${name}!`;
+};
+
+// Short Arrow Function
+const add = (a, b) => a + b;
+
+// Function with Default Parameters
+const multiply = (a, b = 1) => a * b;
+
+// Higher-Order Function
+const numbers = [1, 2, 3, 4, 5];
+const doubled = numbers.map(n => n * 2);
+const evens = numbers.filter(n => n % 2 === 0);</code></pre>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-5 bg-light">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-10 mx-auto">
+                        <h2 class="text-center fw-bold mb-5 fade-in">DOM Manipulation</h2>
+                        
+                        <div class="card border-0 shadow-sm fade-in">
+                            <div class="card-body p-5">
+                                <p class="lead mb-4">
+                                    The Document Object Model (DOM) allows JavaScript to interact with HTML elements, 
+                                    modify content, styles, and respond to user interactions.
+                                </p>
+                                
+                                <div class="row g-4">
+                                    <div class="col-lg-6">
+                                        <h4 class="fw-bold mb-3">Selecting Elements</h4>
+                                        <pre class="bg-light p-3 rounded"><code>// Select by ID
+const element = document.getElementById('myId');
+
+// Select by Class
+const elements = document.getElementsByClassName('myClass');
+const element2 = document.querySelector('.myClass');
+const allElements = document.querySelectorAll('.myClass');
+
+// Select by Tag
+const paragraphs = document.getElementsByTagName('p');
+
+// Select by Attribute
+const inputs = document.querySelectorAll('input[type="text"]');
+
+// Modern Selectors
+const button = document.querySelector('#submit-btn');
+const cards = document.querySelectorAll('.card');</code></pre>
+                                    </div>
+                                    
+                                    <div class="col-lg-6">
+                                        <h4 class="fw-bold mb-3">Modifying Elements</h4>
+                                        <pre class="bg-light p-3 rounded"><code>// Change Content
+element.textContent = "New text";
+element.innerHTML = "&lt;strong&gt;Bold text&lt;/strong&gt;";
+
+// Modify Attributes
+element.setAttribute('class', 'new-class');
+element.src = 'new-image.jpg';
+element.id = 'new-id';
+
+// Change Styles
+element.style.color = 'red';
+element.style.backgroundColor = 'blue';
+element.classList.add('active');
+element.classList.remove('hidden');
+element.classList.toggle('visible');
+
+// Create and Add Elements
+const newDiv = document.createElement('div');
+newDiv.textContent = 'New element';
+document.body.appendChild(newDiv);</code></pre>
+                                    </div>
+                                </div>
+
+                                <div class="mt-4">
+                                    <h4 class="fw-bold mb-3">Interactive DOM Demo</h4>
+                                    <div class="bg-light p-4 rounded">
+                                        <div class="row g-3">
+                                            <div class="col-md-6">
+                                                <button class="btn btn-primary" onclick="changeText()">Change Text</button>
+                                                <button class="btn btn-success" onclick="addElement()">Add Element</button>
+                                                <button class="btn btn-warning" onclick="toggleClass()">Toggle Style</button>
+                                            </div>
+                                            <div class="col-md-6">
+                                                <div id="demo-area" class="border p-3 rounded bg-white">
+                                                    <p id="demo-text">This text can be changed!</p>
+                                                    <div id="element-container"></div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-5">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-10 mx-auto">
+                        <h2 class="text-center fw-bold mb-5 fade-in">Event Handling</h2>
+                        
+                        <div class="row g-4">
+                            <div class="col-lg-6">
+                                <div class="card border-0 shadow-sm fade-in">
+                                    <div class="card-body">
+                                        <h4 class="card-title text-primary">Event Listeners</h4>
+                                        <p class="card-text">JavaScript can respond to user interactions through events.</p>
+                                        
+                                        <pre class="bg-light p-3 rounded"><code>// Click Event
+button.addEventListener('click', function(event) {
+    console.log('Button clicked!');
+    event.preventDefault(); // Prevent default behavior
+});
+
+// Multiple Events
+const input = document.querySelector('#email');
+input.addEventListener('focus', () => {
+    input.style.borderColor = 'blue';
+});
+
+input.addEventListener('blur', () => {
+    input.style.borderColor = '';
+});
+
+// Keyboard Events
+document.addEventListener('keydown', (event) => {
+    if (event.key === 'Enter') {
+        console.log('Enter key pressed');
+    }
+});</code></pre>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="col-lg-6">
+                                <div class="card border-0 shadow-sm fade-in">
+                                    <div class="card-body">
+                                        <h4 class="card-title text-success">Event Types</h4>
+                                        <p class="card-text">Common events you can listen for in web applications.</p>
+                                        
+                                        <ul class="list-unstyled">
+                                            <li class="mb-2"><i class="fas fa-mouse-pointer text-primary me-2"></i><strong>Mouse:</strong> click, dblclick, mouseenter, mouseleave</li>
+                                            <li class="mb-2"><i class="fas fa-keyboard text-success me-2"></i><strong>Keyboard:</strong> keydown, keyup, keypress</li>
+                                            <li class="mb-2"><i class="fas fa-edit text-warning me-2"></i><strong>Form:</strong> submit, change, input, focus, blur</li>
+                                            <li class="mb-2"><i class="fas fa-window-maximize text-info me-2"></i><strong>Window:</strong> load, resize, scroll</li>
+                                            <li class="mb-2"><i class="fas fa-mobile-alt text-danger me-2"></i><strong>Touch:</strong> touchstart, touchend, touchmove</li>
+                                        </ul>
+
+                                        <div class="alert alert-info">
+                                            <small><strong>Tip:</strong> Use event delegation for dynamically created elements.</small>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-5 bg-light">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-10 mx-auto">
+                        <h2 class="text-center fw-bold mb-5 fade-in">Fetch API and Promises</h2>
+                        
+                        <div class="card border-0 shadow-sm fade-in">
+                            <div class="card-body p-5">
+                                <p class="lead mb-4">
+                                    Modern JavaScript uses the Fetch API for making HTTP requests and Promises for handling asynchronous operations.
+                                </p>
+                                
+                                <div class="row g-4">
+                                    <div class="col-lg-6">
+                                        <h4 class="fw-bold mb-3">Fetch API</h4>
+                                        <pre class="bg-light p-3 rounded"><code>// GET Request
+fetch('https://api.example.com/data')
+    .then(response => response.json())
+    .then(data => {
+        console.log(data);
+        displayData(data);
+    })
+    .catch(error => {
+        console.error('Error:', error);
+    });
+
+// POST Request
+fetch('https://api.example.com/users', {
+    method: 'POST',
+    headers: {
+        'Content-Type': 'application/json',
+    },
+    body: JSON.stringify({
+        name: 'John Doe',
+        email: 'john@example.com'
+    })
+})
+.then(response => response.json())
+.then(data => console.log(data));</code></pre>
+                                    </div>
+                                    
+                                    <div class="col-lg-6">
+                                        <h4 class="fw-bold mb-3">Async/Await</h4>
+                                        <pre class="bg-light p-3 rounded"><code>// Modern Async/Await Syntax
+async function fetchUserData(userId) {
+    try {
+        const response = await fetch(`/api/users/${userId}`);
+        
+        if (!response.ok) {
+            throw new Error('Network response was not ok');
+        }
+        
+        const userData = await response.json();
+        return userData;
+    } catch (error) {
+        console.error('Fetch error:', error);
+        throw error;
+    }
+}
+
+// Using the async function
+async function displayUser(id) {
+    try {
+        const user = await fetchUserData(id);
+        document.getElementById('user-name').textContent = user.name;
+    } catch (error) {
+        showErrorMessage('Failed to load user data');
+    }
+}</code></pre>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-5">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-10 mx-auto">
+                        <h2 class="text-center fw-bold mb-5 fade-in">Interactive JavaScript Quiz</h2>
+                        
+                        <div class="quiz-container">
+                            <div class="quiz-question">
+                                <h4>Which method is used to add an event listener to an element?</h4>
+                            </div>
+                            <div class="d-grid gap-2">
+                                <button class="quiz-option" data-correct="false">element.onClick()</button>
+                                <button class="quiz-option" data-correct="true">element.addEventListener()</button>
+                                <button class="quiz-option" data-correct="false">element.attachEvent()</button>
+                                <button class="quiz-option" data-correct="false">element.bindEvent()</button>
+                            </div>
+                            <div class="quiz-feedback mt-3" style="display: none;" aria-live="polite"></div>
+                        </div>
+
+                        <div class="quiz-container">
+                            <div class="quiz-question">
+                                <h4>What does the 'const' keyword do in JavaScript?</h4>
+                            </div>
+                            <div class="d-grid gap-2">
+                                <button class="quiz-option" data-correct="false">Creates a variable that can be changed</button>
+                                <button class="quiz-option" data-correct="true">Creates a constant that cannot be reassigned</button>
+                                <button class="quiz-option" data-correct="false">Creates a global variable</button>
+                                <button class="quiz-option" data-correct="false">Creates a function</button>
+                            </div>
+                            <div class="quiz-feedback mt-3" style="display: none;" aria-live="polite"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-5 bg-light">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-10 mx-auto">
+                        <h2 class="text-center fw-bold mb-5 fade-in">Theme Toggle Demo</h2>
+                        
+                        <div class="card border-0 shadow-sm fade-in">
+                            <div class="card-body p-5">
+                                <p class="lead mb-4">
+                                    This website demonstrates a practical JavaScript feature: theme switching with localStorage persistence.
+                                </p>
+                                
+                                <div class="row g-4">
+                                    <div class="col-lg-6">
+                                        <h4 class="fw-bold mb-3">Theme Toggle Implementation</h4>
+                                        <pre class="bg-light p-3 rounded"><code>class ThemeToggle {
+    constructor() {
+        this.currentTheme = localStorage.getItem('theme') || 'light';
+        this.applyTheme(this.currentTheme);
+        this.setupToggleButton();
+    }
+    
+    setupToggleButton() {
+        const toggleBtn = document.querySelector('.theme-toggle');
+        toggleBtn.addEventListener('click', () => {
+            this.toggleTheme();
+        });
+    }
+    
+    toggleTheme() {
+        this.currentTheme = this.currentTheme === 'dark' ? 'light' : 'dark';
+        this.applyTheme(this.currentTheme);
+        localStorage.setItem('theme', this.currentTheme);
+    }
+    
+    applyTheme(theme) {
+        document.documentElement.setAttribute('data-theme', theme);
+        this.updateToggleIcon(theme);
+    }
+}</code></pre>
+                                    </div>
+                                    
+                                    <div class="col-lg-6">
+                                        <h4 class="fw-bold mb-3">Key JavaScript Concepts</h4>
+                                        <ul class="list-unstyled">
+                                            <li class="mb-3">
+                                                <i class="fas fa-save text-primary me-2"></i>
+                                                <strong>localStorage:</strong> Persist user preferences across sessions
+                                            </li>
+                                            <li class="mb-3">
+                                                <i class="fas fa-mouse-pointer text-success me-2"></i>
+                                                <strong>Event Listeners:</strong> Respond to user interactions
+                                            </li>
+                                            <li class="mb-3">
+                                                <i class="fas fa-palette text-warning me-2"></i>
+                                                <strong>DOM Manipulation:</strong> Dynamically change page appearance
+                                            </li>
+                                            <li class="mb-3">
+                                                <i class="fas fa-cog text-info me-2"></i>
+                                                <strong>CSS Custom Properties:</strong> JavaScript-controlled styling
+                                            </li>
+                                        </ul>
+                                        
+                                        <div class="alert alert-success">
+                                            <i class="fas fa-lightbulb me-2"></i>
+                                            <strong>Try it:</strong> Click the theme toggle button in the navigation to see this feature in action!
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 mb-4">
+                    <h5><i class="fas fa-code me-2"></i>Portfolio</h5>
+                    <p class="text-muted">A comprehensive showcase of full stack development skills.</p>
+                </div>
+                <div class="col-lg-2 col-md-3 mb-4">
+                    <h6>Technologies</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="html.html">HTML</a></li>
+                        <li><a href="css.html">CSS</a></li>
+                        <li><a href="bootstrap.html">Bootstrap</a></li>
+                        <li><a href="javascript.html">JavaScript</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2 col-md-3 mb-4">
+                    <h6>Backend</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="databases/index.html">Databases</a></li>
+                        <li><a href="databases/mongodb.html">MongoDB</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2 col-md-3 mb-4">
+                    <h6>Portfolio</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2 col-md-3 mb-4">
+                    <h6>Resources</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="#" onclick="window.print()">Print Version</a></li>
+                    </ul>
+                </div>
+            </div>
+            <hr class="my-4">
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <p class="text-muted mb-0">&copy; 2025 Portfolio.</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <small class="text-muted">Designed for accessibility and performance</small>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <button class="back-to-top" aria-label="Back to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/main.js"></script>
+    
+    <script>
+        // Demo functions for interactive examples
+        function changeText() {
+            const element = document.getElementById('demo-text');
+            const messages = [
+                'Text changed with JavaScript!',
+                'DOM manipulation in action!',
+                'JavaScript is powerful!',
+                'This text can be changed!'
+            ];
+            const randomMessage = messages[Math.floor(Math.random() * messages.length)];
+            element.textContent = randomMessage;
+            element.style.color = `hsl(${Math.random() * 360}, 70%, 50%)`;
+        }
+        
+        function addElement() {
+            const container = document.getElementById('element-container');
+            const newElement = document.createElement('div');
+            newElement.className = 'alert alert-info mt-2';
+            newElement.textContent = `Element added at ${new Date().toLocaleTimeString()}`;
+            container.appendChild(newElement);
+        }
+        
+        function toggleClass() {
+            const demoArea = document.getElementById('demo-area');
+            demoArea.classList.toggle('bg-light');
+            demoArea.classList.toggle('bg-primary');
+            demoArea.classList.toggle('text-white');
+        }
+    </script>
+</body>
+</html>

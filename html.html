@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Learn HTML fundamentals - semantic markup, forms, accessibility, and modern HTML5 features for web development.">
+    <meta name="keywords" content="HTML, HTML5, semantic markup, web development, forms, accessibility, frontend">
+    <meta name="author" content="Your Name">
+    
+    <title>HTML - Portfolio</title>
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+    <!-- Skip to main content link -->
+    <a href="#main-content" class="sr-only sr-only-focusable">Skip to main content</a>
+    
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-light fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <i class="fas fa-code me-2"></i>Portfolio
+            </a>
+            
+            <div class="d-flex align-items-center order-lg-3">
+                <button class="theme-toggle me-3" type="button" aria-label="Toggle dark mode">
+                    <i class="fas fa-moon"></i>
+                </button>
+                
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" 
+                        aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+            </div>
+            
+            <div class="collapse navbar-collapse order-lg-2" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="fullStackDropdown" role="button" data-bs-toggle="dropdown">Full Stack</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="full-stack/index.html">Overview</a></li>
+                            <li><a class="dropdown-item" href="full-stack/frontend.html">Frontend</a></li>
+                            <li><a class="dropdown-item" href="full-stack/backend.html">Backend</a></li>
+                            <li class="dropdown-divider"></li>
+                            <li class="dropdown-submenu">
+                                <a class="dropdown-item dropdown-toggle" href="full-stack/databases/index.html">Databases</a>
+                                <ul class="dropdown-menu">
+                                    <li><a class="dropdown-item" href="full-stack/databases/index.html">Overview</a></li>
+                                    <li><a class="dropdown-item" href="full-stack/databases/sql.html">SQL</a></li>
+                                    <li><a class="dropdown-item" href="full-stack/databases/nosql.html">NoSQL</a></li>
+                                    <li><a class="dropdown-item" href="full-stack/databases/mongodb.html">MongoDB</a></li>
+                                    <li><a class="dropdown-item" href="full-stack/databases/postgresql.html">PostgreSQL</a></li>
+                                    <li><a class="dropdown-item" href="full-stack/databases/mysql.html">MySQL</a></li>
+                                    <li><a class="dropdown-item" href="full-stack/databases/oracle.html">Oracle</a></li>
+                                    <li><a class="dropdown-item" href="full-stack/databases/firebase.html">Firebase</a></li>
+                                </ul>
+                            </li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="html.html">HTML</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="css.html">CSS</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="bootstrap.html">Bootstrap</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="javascript.html">JavaScript</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main id="main-content" class="pt-5">
+        <!-- Breadcrumbs -->
+        <div class="container mt-4">
+            <nav aria-label="breadcrumb">
+                <ol class="breadcrumb">
+                    <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+                    <li class="breadcrumb-item active" aria-current="page">HTML</li>
+                </ol>
+            </nav>
+        </div>
+
+        <!-- Header Section -->
+        <section class="py-5">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-8 mx-auto text-center">
+                        <h1 class="display-4 fw-bold mb-4 fade-in">
+                            <i class="fab fa-html5 text-danger me-3"></i>
+                            HTML - HyperText Markup Language
+                        </h1>
+                        <p class="lead text-muted fade-in">
+                            The foundation of web development - structuring content with semantic markup
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- HTML Basics -->
+        <section class="py-4">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-10 mx-auto">
+                        <div class="card border-0 shadow-sm fade-in">
+                            <div class="card-body p-5">
+                                <h2 class="h3 fw-bold mb-4">HTML Basics and Structure</h2>
+                                <p class="mb-4">
+                                    HTML (HyperText Markup Language) is the standard markup language for creating web pages. 
+                                    It describes the structure of web content using elements and tags, providing the foundation 
+                                    upon which all websites are built.
+                                </p>
+                                
+                                <h4 class="fw-bold mb-3">Basic HTML Document Structure</h4>
+                                <pre class="bg-light p-3 rounded"><code>&lt;!DOCTYPE html&gt;
+&lt;html lang="en"&gt;
+&lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;
+    &lt;title&gt;Page Title&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;h1&gt;Main Heading&lt;/h1&gt;
+    &lt;p&gt;This is a paragraph.&lt;/p&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+
+                                <div class="row mt-4">
+                                    <div class="col-md-6">
+                                        <h5 class="fw-bold">Key Components:</h5>
+                                        <ul>
+                                            <li><code>&lt;!DOCTYPE html&gt;</code> - Document type declaration</li>
+                                            <li><code>&lt;html&gt;</code> - Root element</li>
+                                            <li><code>&lt;head&gt;</code> - Metadata container</li>
+                                            <li><code>&lt;body&gt;</code> - Visible content</li>
+                                        </ul>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <h5 class="fw-bold">Essential Meta Tags:</h5>
+                                        <ul>
+                                            <li><code>charset</code> - Character encoding</li>
+                                            <li><code>viewport</code> - Mobile responsiveness</li>
+                                            <li><code>description</code> - SEO description</li>
+                                            <li><code>keywords</code> - SEO keywords</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Semantic HTML -->
+        <section class="py-5 bg-light">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-10 mx-auto">
+                        <h2 class="text-center fw-bold mb-5 fade-in">Semantic HTML Elements</h2>
+                        
+                        <div class="row g-4">
+                            <div class="col-lg-6">
+                                <div class="card h-100 border-0 shadow-sm fade-in">
+                                    <div class="card-body">
+                                        <h4 class="card-title text-primary">
+                                            <i class="fas fa-sitemap me-2"></i>Structural Elements
+                                        </h4>
+                                        <p class="card-text">
+                                            Semantic elements provide meaning to the structure of web content, 
+                                            improving accessibility and SEO.
+                                        </p>
+                                        <div class="bg-light p-3 rounded">
+                                            <code>
+                                                &lt;header&gt; - Page/section header<br>
+                                                &lt;nav&gt; - Navigation links<br>
+                                                &lt;main&gt; - Main content area<br>
+                                                &lt;section&gt; - Thematic content grouping<br>
+                                                &lt;article&gt; - Independent content<br>
+                                                &lt;aside&gt; - Sidebar content<br>
+                                                &lt;footer&gt; - Page/section footer
+                                            </code>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="col-lg-6">
+                                <div class="card h-100 border-0 shadow-sm fade-in">
+                                    <div class="card-body">
+                                        <h4 class="card-title text-success">
+                                            <i class="fas fa-text-height me-2"></i>Content Elements
+                                        </h4>
+                                        <p class="card-text">
+                                            Elements that provide semantic meaning to different types of content 
+                                            within your document.
+                                        </p>
+                                        <div class="bg-light p-3 rounded">
+                                            <code>
+                                                &lt;h1&gt; to &lt;h6&gt; - Headings<br>
+                                                &lt;p&gt; - Paragraphs<br>
+                                                &lt;blockquote&gt; - Quoted content<br>
+                                                &lt;figure&gt; - Media with caption<br>
+                                                &lt;figcaption&gt; - Media caption<br>
+                                                &lt;time&gt; - Date/time information<br>
+                                                &lt;mark&gt; - Highlighted text
+                                            </code>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Semantic Example -->
+                        <div class="card border-0 shadow-sm mt-4 fade-in">
+                            <div class="card-body">
+                                <h4 class="fw-bold mb-3">Semantic HTML Example</h4>
+                                <pre class="bg-light p-3 rounded"><code>&lt;article&gt;
+    &lt;header&gt;
+        &lt;h2&gt;Article Title&lt;/h2&gt;
+        &lt;time datetime="2024-01-15"&gt;January 15, 2024&lt;/time&gt;
+    &lt;/header&gt;
+    
+    &lt;section&gt;
+        &lt;p&gt;Article content goes here...&lt;/p&gt;
+        
+        &lt;figure&gt;
+            &lt;img src="image.jpg" alt="Descriptive alt text"&gt;
+            &lt;figcaption&gt;Image caption&lt;/figcaption&gt;
+        &lt;/figure&gt;
+    &lt;/section&gt;
+    
+    &lt;footer&gt;
+        &lt;p&gt;By: &lt;strong&gt;Author Name&lt;/strong&gt;&lt;/p&gt;
+    &lt;/footer&gt;
+&lt;/article&gt;</code></pre>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Forms Section -->
+        <section class="py-5">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-10 mx-auto">
+                        <h2 class="text-center fw-bold mb-5 fade-in">HTML Forms and Validation</h2>
+                        
+                        <div class="row g-4">
+                            <div class="col-lg-6">
+                                <div class="card border-0 shadow-sm fade-in">
+                                    <div class="card-body">
+                                        <h4 class="fw-bold mb-3">Form Elements</h4>
+                                        <p class="mb-3">HTML provides various input types for collecting user data:</p>
+                                        
+                                        <div class="bg-light p-3 rounded mb-3">
+                                            <code>
+                                                &lt;input type="text"&gt; - Text input<br>
+                                                &lt;input type="email"&gt; - Email input<br>
+                                                &lt;input type="password"&gt; - Password input<br>
+                                                &lt;input type="number"&gt; - Number input<br>
+                                                &lt;input type="date"&gt; - Date picker<br>
+                                                &lt;textarea&gt; - Multi-line text<br>
+                                                &lt;select&gt; - Dropdown menu<br>
+                                                &lt;input type="checkbox"&gt; - Checkbox<br>
+                                                &lt;input type="radio"&gt; - Radio button
+                                            </code>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="col-lg-6">
+                                <div class="card border-0 shadow-sm fade-in">
+                                    <div class="card-body">
+                                        <h4 class="fw-bold mb-3">HTML5 Validation</h4>
+                                        <p class="mb-3">Built-in validation attributes for better user experience:</p>
+                                        
+                                        <div class="bg-light p-3 rounded mb-3">
+                                            <code>
+                                                required - Field is mandatory<br>
+                                                pattern="regex" - Custom validation<br>
+                                                min/max - Number/date limits<br>
+                                                minlength/maxlength - Text length<br>
+                                                placeholder - Hint text<br>
+                                                autocomplete - Browser suggestions<br>
+                                                novalidate - Disable validation
+                                            </code>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Form Example -->
+                        <div class="card border-0 shadow-sm mt-4 fade-in">
+                            <div class="card-body">
+                                <h4 class="fw-bold mb-3">Complete Form Example</h4>
+                                <div class="row">
+                                    <div class="col-lg-6">
+                                        <pre class="bg-light p-3 rounded"><code>&lt;form action="/submit" method="POST"&gt;
+    &lt;fieldset&gt;
+        &lt;legend&gt;Contact Information&lt;/legend&gt;
+        
+        &lt;label for="name"&gt;Full Name:&lt;/label&gt;
+        &lt;input type="text" id="name" name="name" 
+               required minlength="2"&gt;
+        
+        &lt;label for="email"&gt;Email:&lt;/label&gt;
+        &lt;input type="email" id="email" name="email" 
+               required&gt;
+        
+        &lt;label for="message"&gt;Message:&lt;/label&gt;
+        &lt;textarea id="message" name="message" 
+                  required rows="4"&gt;&lt;/textarea&gt;
+        
+        &lt;button type="submit"&gt;Send Message&lt;/button&gt;
+    &lt;/fieldset&gt;
+&lt;/form&gt;</code></pre>
+                                    </div>
+                                    <div class="col-lg-6">
+                                        <h5 class="fw-bold">Best Practices:</h5>
+                                        <ul>
+                                            <li>Always use <code>&lt;label&gt;</code> elements</li>
+                                            <li>Group related fields with <code>&lt;fieldset&gt;</code></li>
+                                            <li>Provide clear <code>&lt;legend&gt;</code> descriptions</li>
+                                            <li>Use appropriate input types</li>
+                                            <li>Include validation attributes</li>
+                                            <li>Provide helpful error messages</li>
+                                            <li>Test with keyboard navigation</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Accessibility Section -->
+        <section class="py-5 bg-light">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-10 mx-auto">
+                        <h2 class="text-center fw-bold mb-5 fade-in">HTML Accessibility</h2>
+                        
+                        <div class="card border-0 shadow-sm fade-in">
+                            <div class="card-body p-5">
+                                <p class="lead mb-4">
+                                    Accessibility ensures that web content is usable by people with disabilities. 
+                                    HTML provides many built-in features to support accessibility.
+                                </p>
+                                
+                                <div class="row g-4">
+                                    <div class="col-lg-6">
+                                        <h4 class="fw-bold text-primary">ARIA Attributes</h4>
+                                        <div class="bg-light p-3 rounded mb-3">
+                                            <code>
+                                                aria-label="Description"<br>
+                                                aria-labelledby="element-id"<br>
+                                                aria-describedby="help-text"<br>
+                                                aria-expanded="true/false"<br>
+                                                aria-hidden="true/false"<br>
+                                                role="button/navigation/main"
+                                            </code>
+                                        </div>
+                                        
+                                        <h5 class="fw-bold">Example:</h5>
+                                        <div class="bg-light p-3 rounded">
+                                            <code>
+                                                &lt;button aria-label="Close dialog" 
+                                                        aria-expanded="false"&gt;
+                                                    ×
+                                                &lt;/button&gt;
+                                            </code>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="col-lg-6">
+                                        <h4 class="fw-bold text-success">Best Practices</h4>
+                                        <ul class="list-unstyled">
+                                            <li class="mb-2">
+                                                <i class="fas fa-check text-success me-2"></i>
+                                                Use semantic HTML elements
+                                            </li>
+                                            <li class="mb-2">
+                                                <i class="fas fa-check text-success me-2"></i>
+                                                Provide alt text for images
+                                            </li>
+                                            <li class="mb-2">
+                                                <i class="fas fa-check text-success me-2"></i>
+                                                Ensure proper heading hierarchy
+                                            </li>
+                                            <li class="mb-2">
+                                                <i class="fas fa-check text-success me-2"></i>
+                                                Use sufficient color contrast
+                                            </li>
+                                            <li class="mb-2">
+                                                <i class="fas fa-check text-success me-2"></i>
+                                                Make content keyboard navigable
+                                            </li>
+                                            <li class="mb-2">
+                                                <i class="fas fa-check text-success me-2"></i>
+                                                Provide skip navigation links
+                                            </li>
+                                        </ul>
+                                    </div>
+                                </div>
+
+                                <div class="alert alert-info mt-4">
+                                    <i class="fas fa-universal-access me-2"></i>
+                                    <strong>Remember:</strong> Good HTML accessibility benefits everyone, not just users with disabilities. 
+                                    It improves SEO, mobile experience, and overall usability.
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 mb-4">
+                    <h5><i class="fas fa-code me-2"></i>Portfolio</h5>
+                    <p class="text-muted">
+                        A comprehensive showcase of full stack development skills and modern web technologies.
+                    </p>
+                </div>
+                <div class="col-lg-2 col-md-3 mb-4">
+                    <h6>Technologies</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="html.html">HTML</a></li>
+                        <li><a href="css.html">CSS</a></li>
+                        <li><a href="bootstrap.html">Bootstrap</a></li>
+                        <li><a href="javascript.html">JavaScript</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2 col-md-3 mb-4">
+                    <h6>Backend</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="databases/index.html">Databases</a></li>
+                        <li><a href="databases/mongodb.html">MongoDB</a></li>
+                        <li><a href="full-stack.html">Full Stack</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2 col-md-3 mb-4">
+                    <h6>Portfolio</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2 col-md-3 mb-4">
+                    <h6>Resources</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="#" onclick="window.print()">Print Version</a></li>
+                        <li><a href="#main-content">Skip to Content</a></li>
+                    </ul>
+                </div>
+            </div>
+            <hr class="my-4">
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <p class="text-muted mb-0">
+                        &copy; 2025 Portfolio.
+                    </p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <small class="text-muted">
+                        Designed for accessibility and performance
+                    </small>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" aria-label="Back to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JS -->
+    <script src="assets/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Database fundamentals - SQL vs NoSQL, CRUD operations, REST APIs, and data management concepts.">
+    <meta name="keywords" content="databases, SQL, NoSQL, CRUD, REST API, data management, web development">
+    <meta name="author" content="Your Name">
+    
+    <title>Databases Overview - Portfolio</title>
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../assets/css/styles.css">
+</head>
+<body>
+    <a href="#main-content" class="sr-only sr-only-focusable">Skip to main content</a>
+    
+    <nav class="navbar navbar-expand-lg navbar-light fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="../index.html">
+                <i class="fas fa-code me-2"></i>Portfolio
+            </a>
+            
+            <div class="d-flex align-items-center order-lg-3">
+                <button class="theme-toggle me-3" type="button" aria-label="Toggle dark mode">
+                    <i class="fas fa-moon"></i>
+                </button>
+                
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+            </div>
+            
+            <div class="collapse navbar-collapse order-lg-2" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="../index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="../full-stack.html">Full Stack Development</a></li>
+                    <li class="nav-item"><a class="nav-link" href="../html.html">HTML</a></li>
+                    <li class="nav-item"><a class="nav-link" href="../css.html">CSS</a></li>
+                    <li class="nav-item"><a class="nav-link" href="../bootstrap.html">Bootstrap</a></li>
+                    <li class="nav-item"><a class="nav-link" href="../javascript.html">JavaScript</a></li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle active" href="#" id="databasesDropdown" role="button" data-bs-toggle="dropdown">Databases</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item active" href="index.html">Overview</a></li>
+                            <li><a class="dropdown-item" href="mongodb.html">MongoDB</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item"><a class="nav-link" href="../projects.html">Projects</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main id="main-content" class="pt-5">
+        <div class="container mt-4">
+            <nav aria-label="breadcrumb">
+                <ol class="breadcrumb">
+                    <li class="breadcrumb-item"><a href="../index.html">Home</a></li>
+                    <li class="breadcrumb-item"><a href="index.html">Databases</a></li>
+                    <li class="breadcrumb-item active" aria-current="page">Overview</li>
+                </ol>
+            </nav>
+        </div>
+
+        <section class="py-5">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-8 mx-auto text-center">
+                        <h1 class="display-4 fw-bold mb-4 fade-in">
+                            <i class="fas fa-database text-primary me-3"></i>Database Technologies
+                        </h1>
+                        <p class="lead text-muted fade-in">
+                            Understanding data storage, management, and retrieval in modern web applications
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-4">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-10 mx-auto">
+                        <div class="card border-0 shadow-sm fade-in">
+                            <div class="card-body p-5">
+                                <h2 class="h3 fw-bold mb-4">What are Databases?</h2>
+                                <p class="mb-4">
+                                    Databases are organized collections of structured information, or data, typically stored 
+                                    electronically in a computer system. They serve as the backbone of modern web applications, 
+                                    storing everything from user accounts to content and application state.
+                                </p>
+                                
+                                <div class="row g-4">
+                                    <div class="col-md-4">
+                                        <div class="text-center">
+                                            <i class="fas fa-shield-alt fa-3x text-primary mb-3"></i>
+                                            <h5>Data Security</h5>
+                                            <p class="text-muted">Protect sensitive information with encryption and access controls</p>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-4">
+                                        <div class="text-center">
+                                            <i class="fas fa-tachometer-alt fa-3x text-success mb-3"></i>
+                                            <h5>Performance</h5>
+                                            <p class="text-muted">Optimized for fast data retrieval and efficient storage</p>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-4">
+                                        <div class="text-center">
+                                            <i class="fas fa-expand-arrows-alt fa-3x text-warning mb-3"></i>
+                                            <h5>Scalability</h5>
+                                            <p class="text-muted">Handle growing amounts of data and concurrent users</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-5 bg-light">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-10 mx-auto">
+                        <h2 class="text-center fw-bold mb-5 fade-in">SQL vs NoSQL Databases</h2>
+                        
+                        <div class="row g-4">
+                            <div class="col-lg-6">
+                                <div class="card h-100 border-0 shadow-sm fade-in">
+                                    <div class="card-header bg-primary text-white">
+                                        <h4 class="mb-0 text-center">
+                                            <i class="fas fa-table me-2"></i>SQL Databases
+                                        </h4>
+                                    </div>
+                                    <div class="card-body">
+                                        <p class="card-text">
+                                            Structured Query Language (SQL) databases use a relational model with tables, 
+                                            rows, and columns. They enforce ACID properties and use structured schemas.
+                                        </p>
+                                        
+                                        <h5 class="fw-bold">Characteristics:</h5>
+                                        <ul>
+                                            <li>Fixed schema structure</li>
+                                            <li>ACID compliance (Atomicity, Consistency, Isolation, Durability)</li>
+                                            <li>Relationships between tables</li>
+                                            <li>Standardized SQL query language</li>
+                                            <li>Vertical scaling (scale up)</li>
+                                        </ul>
+                                        
+                                        <h5 class="fw-bold">Popular SQL Databases:</h5>
+                                        <div class="d-flex flex-wrap gap-2">
+                                            <span class="badge bg-primary">MySQL</span>
+                                            <span class="badge bg-primary">PostgreSQL</span>
+                                            <span class="badge bg-primary">SQLite</span>
+                                            <span class="badge bg-primary">SQL Server</span>
+                                            <span class="badge bg-primary">Oracle</span>
+                                        </div>
+                                        
+                                        <h5 class="fw-bold mt-3">Best For:</h5>
+                                        <ul class="small">
+                                            <li>Complex queries and transactions</li>
+                                            <li>Financial and banking applications</li>
+                                            <li>Applications requiring data consistency</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="col-lg-6">
+                                <div class="card h-100 border-0 shadow-sm fade-in">
+                                    <div class="card-header bg-success text-white">
+                                        <h4 class="mb-0 text-center">
+                                            <i class="fas fa-project-diagram me-2"></i>NoSQL Databases
+                                        </h4>
+                                    </div>
+                                    <div class="card-body">
+                                        <p class="card-text">
+                                            NoSQL databases provide flexible, schema-less data storage. They're designed 
+                                            for scalability and can handle various data types including documents, graphs, and key-value pairs.
+                                        </p>
+                                        
+                                        <h5 class="fw-bold">Characteristics:</h5>
+                                        <ul>
+                                            <li>Flexible or no schema</li>
+                                            <li>Eventual consistency model</li>
+                                            <li>Horizontal scaling (scale out)</li>
+                                            <li>Various data models</li>
+                                            <li>High performance for simple queries</li>
+                                        </ul>
+                                        
+                                        <h5 class="fw-bold">Popular NoSQL Databases:</h5>
+                                        <div class="d-flex flex-wrap gap-2">
+                                            <span class="badge bg-success">MongoDB</span>
+                                            <span class="badge bg-success">Redis</span>
+                                            <span class="badge bg-success">Cassandra</span>
+                                            <span class="badge bg-success">DynamoDB</span>
+                                            <span class="badge bg-success">Neo4j</span>
+                                        </div>
+                                        
+                                        <h5 class="fw-bold mt-3">Best For:</h5>
+                                        <ul class="small">
+                                            <li>Rapid development and prototyping</li>
+                                            <li>Big data and real-time analytics</li>
+                                            <li>Content management systems</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-5">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-10 mx-auto">
+                        <h2 class="text-center fw-bold mb-5 fade-in">CRUD Operations</h2>
+                        
+                        <div class="card border-0 shadow-sm fade-in">
+                            <div class="card-body p-5">
+                                <p class="lead mb-4">
+                                    CRUD represents the four basic operations that can be performed on data: 
+                                    Create, Read, Update, and Delete. These operations form the foundation of data management.
+                                </p>
+                                
+                                <div class="row g-4">
+                                    <div class="col-lg-6">
+                                        <h4 class="fw-bold mb-3">SQL Examples</h4>
+                                        <div class="bg-light p-3 rounded">
+                                            <h6 class="fw-bold text-success">CREATE (INSERT)</h6>
+                                            <code>INSERT INTO users (name, email) VALUES ('John Doe', 'john@example.com');</code>
+                                            
+                                            <h6 class="fw-bold text-primary mt-3">READ (SELECT)</h6>
+                                            <code>SELECT * FROM users WHERE age > 18;</code>
+                                            
+                                            <h6 class="fw-bold text-warning mt-3">UPDATE</h6>
+                                            <code>UPDATE users SET email = 'newemail@example.com' WHERE id = 1;</code>
+                                            
+                                            <h6 class="fw-bold text-danger mt-3">DELETE</h6>
+                                            <code>DELETE FROM users WHERE id = 1;</code>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="col-lg-6">
+                                        <h4 class="fw-bold mb-3">MongoDB Examples</h4>
+                                        <div class="bg-light p-3 rounded">
+                                            <h6 class="fw-bold text-success">CREATE (INSERT)</h6>
+                                            <code>db.users.insertOne({name: "John Doe", email: "john@example.com"});</code>
+                                            
+                                            <h6 class="fw-bold text-primary mt-3">READ (FIND)</h6>
+                                            <code>db.users.find({age: {$gt: 18}});</code>
+                                            
+                                            <h6 class="fw-bold text-warning mt-3">UPDATE</h6>
+                                            <code>db.users.updateOne({_id: ObjectId("...")}, {$set: {email: "new@example.com"}});</code>
+                                            
+                                            <h6 class="fw-bold text-danger mt-3">DELETE</h6>
+                                            <code>db.users.deleteOne({_id: ObjectId("...")});</code>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-5 bg-light">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-10 mx-auto">
+                        <h2 class="text-center fw-bold mb-5 fade-in">REST API Overview</h2>
+                        
+                        <div class="card border-0 shadow-sm fade-in">
+                            <div class="card-body p-5">
+                                <p class="lead mb-4">
+                                    REST (Representational State Transfer) is an architectural style for designing networked applications. 
+                                    RESTful APIs provide a standard way for web applications to communicate with databases.
+                                </p>
+                                
+                                <div class="row g-4">
+                                    <div class="col-lg-8">
+                                        <h4 class="fw-bold mb-3">HTTP Methods and CRUD Mapping</h4>
+                                        <div class="table-responsive">
+                                            <table class="table table-striped">
+                                                <thead class="table-dark">
+                                                    <tr>
+                                                        <th>HTTP Method</th>
+                                                        <th>CRUD Operation</th>
+                                                        <th>Example Endpoint</th>
+                                                        <th>Purpose</th>
+                                                    </tr>
+                                                </thead>
+                                                <tbody>
+                                                    <tr>
+                                                        <td><span class="badge bg-success">POST</span></td>
+                                                        <td>Create</td>
+                                                        <td><code>POST /api/users</code></td>
+                                                        <td>Create new user</td>
+                                                    </tr>
+                                                    <tr>
+                                                        <td><span class="badge bg-primary">GET</span></td>
+                                                        <td>Read</td>
+                                                        <td><code>GET /api/users/123</code></td>
+                                                        <td>Retrieve user by ID</td>
+                                                    </tr>
+                                                    <tr>
+                                                        <td><span class="badge bg-warning">PUT</span></td>
+                                                        <td>Update</td>
+                                                        <td><code>PUT /api/users/123</code></td>
+                                                        <td>Update entire user</td>
+                                                    </tr>
+                                                    <tr>
+                                                        <td><span class="badge bg-info">PATCH</span></td>
+                                                        <td>Update</td>
+                                                        <td><code>PATCH /api/users/123</code></td>
+                                                        <td>Partial user update</td>
+                                                    </tr>
+                                                    <tr>
+                                                        <td><span class="badge bg-danger">DELETE</span></td>
+                                                        <td>Delete</td>
+                                                        <td><code>DELETE /api/users/123</code></td>
+                                                        <td>Delete user</td>
+                                                    </tr>
+                                                </tbody>
+                                            </table>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="col-lg-4">
+                                        <h4 class="fw-bold mb-3">REST Principles</h4>
+                                        <ul class="list-unstyled">
+                                            <li class="mb-2">
+                                                <i class="fas fa-check text-success me-2"></i>
+                                                <strong>Stateless:</strong> Each request contains all necessary information
+                                            </li>
+                                            <li class="mb-2">
+                                                <i class="fas fa-check text-success me-2"></i>
+                                                <strong>Resource-based:</strong> URLs represent resources
+                                            </li>
+                                            <li class="mb-2">
+                                                <i class="fas fa-check text-success me-2"></i>
+                                                <strong>HTTP Methods:</strong> Use appropriate verbs
+                                            </li>
+                                            <li class="mb-2">
+                                                <i class="fas fa-check text-success me-2"></i>
+                                                <strong>JSON Format:</strong> Standardized data exchange
+                                            </li>
+                                            <li class="mb-2">
+                                                <i class="fas fa-check text-success me-2"></i>
+                                                <strong>Status Codes:</strong> Meaningful HTTP responses
+                                            </li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-5">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-10 mx-auto">
+                        <h2 class="text-center fw-bold mb-5 fade-in">Database Technologies Deep Dive</h2>
+                        
+                        <div class="row g-4">
+                            <div class="col-lg-6">
+                                <div class="card h-100 border-0 shadow-sm fade-in">
+                                    <div class="card-body text-center p-4">
+                                        <div class="mb-3">
+                                            <i class="fas fa-leaf fa-4x text-success"></i>
+                                        </div>
+                                        <h4 class="card-title fw-bold">MongoDB</h4>
+                                        <p class="card-text">
+                                            Document-oriented NoSQL database that stores data in flexible, JSON-like documents. 
+                                            Perfect for modern web applications requiring rapid development and scalability.
+                                        </p>
+                                        <ul class="list-unstyled text-start">
+                                            <li><i class="fas fa-check text-success me-2"></i>Document-based storage</li>
+                                            <li><i class="fas fa-check text-success me-2"></i>Flexible schema</li>
+                                            <li><i class="fas fa-check text-success me-2"></i>Horizontal scaling</li>
+                                            <li><i class="fas fa-check text-success me-2"></i>Rich query language</li>
+                                        </ul>
+                                        <a href="mongodb.html" class="btn btn-success">
+                                            Learn MongoDB <i class="fas fa-arrow-right ms-2"></i>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="col-lg-6">
+                                <div class="card h-100 border-0 shadow-sm fade-in">
+                                    <div class="card-body text-center p-4">
+                                        <div class="mb-3">
+                                            <i class="fas fa-database fa-4x text-primary"></i>
+                                        </div>
+                                        <h4 class="card-title fw-bold">Relational Databases</h4>
+                                        <p class="card-text">
+                                            Traditional SQL databases like MySQL and PostgreSQL provide ACID compliance 
+                                            and complex query capabilities for applications requiring data consistency.
+                                        </p>
+                                        <ul class="list-unstyled text-start">
+                                            <li><i class="fas fa-check text-primary me-2"></i>ACID compliance</li>
+                                            <li><i class="fas fa-check text-primary me-2"></i>Complex joins</li>
+                                            <li><i class="fas fa-check text-primary me-2"></i>Data integrity</li>
+                                            <li><i class="fas fa-check text-primary me-2"></i>Mature ecosystem</li>
+                                        </ul>
+                                        <button class="btn btn-primary" disabled>
+                                            Coming Soon <i class="fas fa-clock ms-2"></i>
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 mb-4">
+                    <h5><i class="fas fa-code me-2"></i>Portfolio</h5>
+                    <p class="text-muted">A comprehensive showcase of full stack development skills.</p>
+                </div>
+                <div class="col-lg-2 col-md-3 mb-4">
+                    <h6>Technologies</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="../html.html">HTML</a></li>
+                        <li><a href="../css.html">CSS</a></li>
+                        <li><a href="../bootstrap.html">Bootstrap</a></li>
+                        <li><a href="../javascript.html">JavaScript</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2 col-md-3 mb-4">
+                    <h6>Backend</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="index.html">Databases</a></li>
+                        <li><a href="mongodb.html">MongoDB</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2 col-md-3 mb-4">
+                    <h6>Portfolio</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="../projects.html">Projects</a></li>
+                        <li><a href="../about.html">About</a></li>
+                        <li><a href="../contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2 col-md-3 mb-4">
+                    <h6>Resources</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="#" onclick="window.print()">Print Version</a></li>
+                    </ul>
+                </div>
+            </div>
+            <hr class="my-4">
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <p class="text-muted mb-0">&copy; 2025 Portfolio.</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <small class="text-muted">Designed for accessibility and performance</small>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <button class="back-to-top" aria-label="Back to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="../assets/js/main.js"></script>
+</body>
+</html>

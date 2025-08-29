@@ -1,0 +1,587 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="MongoDB fundamentals - document database, collections, CRUD operations, and integration with MERN stack applications.">
+    <meta name="keywords" content="MongoDB, NoSQL, document database, MERN stack, collections, CRUD, web development">
+    <meta name="author" content="Your Name">
+    
+    <title>MongoDB - Portfolio</title>
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../assets/css/styles.css">
+</head>
+<body>
+    <a href="#main-content" class="sr-only sr-only-focusable">Skip to main content</a>
+    
+    <nav class="navbar navbar-expand-lg navbar-light fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="../index.html">
+                <i class="fas fa-code me-2"></i>Portfolio
+            </a>
+            
+            <div class="d-flex align-items-center order-lg-3">
+                <button class="theme-toggle me-3" type="button" aria-label="Toggle dark mode">
+                    <i class="fas fa-moon"></i>
+                </button>
+                
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+            </div>
+            
+            <div class="collapse navbar-collapse order-lg-2" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="../index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="../full-stack.html">Full Stack Development</a></li>
+                    <li class="nav-item"><a class="nav-link" href="../html.html">HTML</a></li>
+                    <li class="nav-item"><a class="nav-link" href="../css.html">CSS</a></li>
+                    <li class="nav-item"><a class="nav-link" href="../bootstrap.html">Bootstrap</a></li>
+                    <li class="nav-item"><a class="nav-link" href="../javascript.html">JavaScript</a></li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle active" href="#" id="databasesDropdown" role="button" data-bs-toggle="dropdown">Databases</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="index.html">Overview</a></li>
+                            <li><a class="dropdown-item active" href="mongodb.html">MongoDB</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item"><a class="nav-link" href="../projects.html">Projects</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main id="main-content" class="pt-5">
+        <div class="container mt-4">
+            <nav aria-label="breadcrumb">
+                <ol class="breadcrumb">
+                    <li class="breadcrumb-item"><a href="../index.html">Home</a></li>
+                    <li class="breadcrumb-item"><a href="index.html">Databases</a></li>
+                    <li class="breadcrumb-item active" aria-current="page">MongoDB</li>
+                </ol>
+            </nav>
+        </div>
+
+        <section class="py-5">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-8 mx-auto text-center">
+                        <h1 class="display-4 fw-bold mb-4 fade-in">
+                            <i class="fas fa-leaf text-success me-3"></i>MongoDB
+                        </h1>
+                        <p class="lead text-muted fade-in">
+                            The document database for modern applications - flexible, scalable, and developer-friendly
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-4">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-10 mx-auto">
+                        <div class="card border-0 shadow-sm fade-in">
+                            <div class="card-body p-5">
+                                <h2 class="h3 fw-bold mb-4">What is MongoDB?</h2>
+                                <p class="mb-4">
+                                    MongoDB is a document-oriented NoSQL database that stores data in flexible, JSON-like documents. 
+                                    Unlike traditional relational databases, MongoDB doesn't require a predefined schema, making it 
+                                    ideal for applications with evolving data requirements.
+                                </p>
+                                
+                                <div class="row g-4">
+                                    <div class="col-md-6">
+                                        <h4 class="fw-bold mb-3">Key Features</h4>
+                                        <ul class="list-unstyled">
+                                            <li class="mb-2">
+                                                <i class="fas fa-file-alt text-success me-2"></i>
+                                                <strong>Document-Based:</strong> Store data as BSON documents
+                                            </li>
+                                            <li class="mb-2">
+                                                <i class="fas fa-expand-arrows-alt text-primary me-2"></i>
+                                                <strong>Flexible Schema:</strong> No rigid table structure required
+                                            </li>
+                                            <li class="mb-2">
+                                                <i class="fas fa-search text-warning me-2"></i>
+                                                <strong>Rich Queries:</strong> Powerful query language and indexing
+                                            </li>
+                                            <li class="mb-2">
+                                                <i class="fas fa-layer-group text-info me-2"></i>
+                                                <strong>Horizontal Scaling:</strong> Built-in sharding support
+                                            </li>
+                                        </ul>
+                                    </div>
+                                    
+                                    <div class="col-md-6">
+                                        <h4 class="fw-bold mb-3">Document Example</h4>
+                                        <pre class="bg-light p-3 rounded"><code>{
+  "_id": ObjectId("..."),
+  "name": "John Doe",
+  "email": "john@example.com",
+  "age": 30,
+  "address": {
+    "street": "123 Main St",
+    "city": "New York",
+    "zipCode": "10001"
+  },
+  "hobbies": ["reading", "coding", "hiking"],
+  "isActive": true,
+  "createdAt": ISODate("2024-01-15T10:30:00Z")
+}</code></pre>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-5 bg-light">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-10 mx-auto">
+                        <h2 class="text-center fw-bold mb-5 fade-in">Documents and Collections</h2>
+                        
+                        <div class="row g-4">
+                            <div class="col-lg-6">
+                                <div class="card h-100 border-0 shadow-sm fade-in">
+                                    <div class="card-body">
+                                        <h4 class="card-title text-success">
+                                            <i class="fas fa-file-alt me-2"></i>Documents
+                                        </h4>
+                                        <p class="card-text">
+                                            Documents are the basic unit of data in MongoDB, similar to rows in relational databases. 
+                                            They're stored in BSON (Binary JSON) format and can contain nested objects and arrays.
+                                        </p>
+                                        
+                                        <h5 class="fw-bold">Document Structure:</h5>
+                                        <ul>
+                                            <li><strong>_id:</strong> Unique identifier (automatically generated)</li>
+                                            <li><strong>Fields:</strong> Key-value pairs of various data types</li>
+                                            <li><strong>Nested Objects:</strong> Documents within documents</li>
+                                            <li><strong>Arrays:</strong> Lists of values or documents</li>
+                                        </ul>
+                                        
+                                        <div class="alert alert-info">
+                                            <small><strong>Note:</strong> Documents in the same collection can have different structures.</small>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="col-lg-6">
+                                <div class="card h-100 border-0 shadow-sm fade-in">
+                                    <div class="card-body">
+                                        <h4 class="card-title text-primary">
+                                            <i class="fas fa-folder me-2"></i>Collections
+                                        </h4>
+                                        <p class="card-text">
+                                            Collections are groups of documents, similar to tables in relational databases. 
+                                            They don't enforce a schema, allowing documents with different structures to coexist.
+                                        </p>
+                                        
+                                        <h5 class="fw-bold">Collection Features:</h5>
+                                        <ul>
+                                            <li><strong>Schema-less:</strong> No predefined structure required</li>
+                                            <li><strong>Dynamic:</strong> Can be created on-the-fly</li>
+                                            <li><strong>Indexed:</strong> Support for various index types</li>
+                                            <li><strong>Capped:</strong> Optional fixed-size collections</li>
+                                        </ul>
+                                        
+                                        <h5 class="fw-bold">Common Collections:</h5>
+                                        <div class="d-flex flex-wrap gap-2">
+                                            <span class="badge bg-primary">users</span>
+                                            <span class="badge bg-success">posts</span>
+                                            <span class="badge bg-warning text-dark">products</span>
+                                            <span class="badge bg-info">orders</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-5">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-10 mx-auto">
+                        <h2 class="text-center fw-bold mb-5 fade-in">MongoDB CRUD Operations</h2>
+                        
+                        <div class="row g-4">
+                            <div class="col-lg-6">
+                                <div class="card border-0 shadow-sm fade-in">
+                                    <div class="card-header bg-success text-white">
+                                        <h4 class="mb-0">Create Operations</h4>
+                                    </div>
+                                    <div class="card-body">
+                                        <h5 class="fw-bold">Insert Single Document</h5>
+                                        <pre class="bg-light p-3 rounded"><code>db.users.insertOne({
+  name: "Alice Johnson",
+  email: "alice@example.com",
+  age: 28,
+  department: "Engineering"
+});</code></pre>
+                                        
+                                        <h5 class="fw-bold mt-3">Insert Multiple Documents</h5>
+                                        <pre class="bg-light p-3 rounded"><code>db.users.insertMany([
+  {
+    name: "Bob Smith",
+    email: "bob@example.com",
+    age: 32
+  },
+  {
+    name: "Carol Davis",
+    email: "carol@example.com",
+    age: 29
+  }
+]);</code></pre>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="col-lg-6">
+                                <div class="card border-0 shadow-sm fade-in">
+                                    <div class="card-header bg-primary text-white">
+                                        <h4 class="mb-0">Read Operations</h4>
+                                    </div>
+                                    <div class="card-body">
+                                        <h5 class="fw-bold">Find Documents</h5>
+                                        <pre class="bg-light p-3 rounded"><code>// Find all documents
+db.users.find();
+
+// Find with filter
+db.users.find({age: {$gte: 30}});
+
+// Find one document
+db.users.findOne({email: "alice@example.com"});
+
+// Find with projection
+db.users.find({}, {name: 1, email: 1, _id: 0});</code></pre>
+                                        
+                                        <h5 class="fw-bold mt-3">Query Operators</h5>
+                                        <div class="bg-light p-3 rounded">
+                                            <code>
+                                                $eq, $ne - Equal, Not equal<br>
+                                                $gt, $gte, $lt, $lte - Comparison<br>
+                                                $in, $nin - In array, Not in array<br>
+                                                $and, $or, $not - Logical operators
+                                            </code>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="col-lg-6">
+                                <div class="card border-0 shadow-sm fade-in">
+                                    <div class="card-header bg-warning text-dark">
+                                        <h4 class="mb-0">Update Operations</h4>
+                                    </div>
+                                    <div class="card-body">
+                                        <h5 class="fw-bold">Update Single Document</h5>
+                                        <pre class="bg-light p-3 rounded"><code>db.users.updateOne(
+  {email: "alice@example.com"},
+  {$set: {age: 29, department: "Senior Engineering"}}
+);</code></pre>
+                                        
+                                        <h5 class="fw-bold mt-3">Update Multiple Documents</h5>
+                                        <pre class="bg-light p-3 rounded"><code>db.users.updateMany(
+  {department: "Engineering"},
+  {$inc: {age: 1}}
+);</code></pre>
+                                        
+                                        <h5 class="fw-bold mt-3">Update Operators</h5>
+                                        <div class="bg-light p-3 rounded">
+                                            <code>
+                                                $set - Set field value<br>
+                                                $inc - Increment numeric value<br>
+                                                $push - Add to array<br>
+                                                $pull - Remove from array
+                                            </code>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="col-lg-6">
+                                <div class="card border-0 shadow-sm fade-in">
+                                    <div class="card-header bg-danger text-white">
+                                        <h4 class="mb-0">Delete Operations</h4>
+                                    </div>
+                                    <div class="card-body">
+                                        <h5 class="fw-bold">Delete Single Document</h5>
+                                        <pre class="bg-light p-3 rounded"><code>db.users.deleteOne({
+  email: "alice@example.com"
+});</code></pre>
+                                        
+                                        <h5 class="fw-bold mt-3">Delete Multiple Documents</h5>
+                                        <pre class="bg-light p-3 rounded"><code>db.users.deleteMany({
+  age: {$lt: 25}
+});</code></pre>
+                                        
+                                        <h5 class="fw-bold mt-3">Delete Collection</h5>
+                                        <pre class="bg-light p-3 rounded"><code>// Remove all documents
+db.users.deleteMany({});
+
+// Drop entire collection
+db.users.drop();</code></pre>
+                                        
+                                        <div class="alert alert-warning">
+                                            <small><strong>Warning:</strong> Delete operations are permanent. Always backup important data.</small>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-5 bg-light">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-10 mx-auto">
+                        <h2 class="text-center fw-bold mb-5 fade-in">MongoDB in MERN Stack</h2>
+                        
+                        <div class="card border-0 shadow-sm fade-in">
+                            <div class="card-body p-5">
+                                <p class="lead mb-4">
+                                    MongoDB is the "M" in the MERN stack (MongoDB, Express.js, React, Node.js). 
+                                    It integrates seamlessly with JavaScript applications through the MongoDB Node.js driver and Mongoose ODM.
+                                </p>
+                                
+                                <div class="row g-4">
+                                    <div class="col-lg-6">
+                                        <h4 class="fw-bold mb-3">Node.js Integration</h4>
+                                        <pre class="bg-light p-3 rounded"><code>const { MongoClient } = require('mongodb');
+
+// Connection
+const client = new MongoClient('mongodb://localhost:27017');
+await client.connect();
+const db = client.db('myapp');
+const users = db.collection('users');
+
+// Create
+const result = await users.insertOne({
+  name: 'John Doe',
+  email: 'john@example.com'
+});
+
+// Read
+const user = await users.findOne({
+  email: 'john@example.com'
+});
+
+// Update
+await users.updateOne(
+  {email: 'john@example.com'},
+  {$set: {age: 30}}
+);
+
+// Delete
+await users.deleteOne({email: 'john@example.com'});</code></pre>
+                                    </div>
+                                    
+                                    <div class="col-lg-6">
+                                        <h4 class="fw-bold mb-3">Mongoose ODM</h4>
+                                        <pre class="bg-light p-3 rounded"><code>const mongoose = require('mongoose');
+
+// Schema definition
+const userSchema = new mongoose.Schema({
+  name: {type: String, required: true},
+  email: {type: String, required: true, unique: true},
+  age: {type: Number, min: 0},
+  createdAt: {type: Date, default: Date.now}
+});
+
+// Model
+const User = mongoose.model('User', userSchema);
+
+// Usage
+const user = new User({
+  name: 'Jane Doe',
+  email: 'jane@example.com',
+  age: 25
+});
+
+await user.save();
+
+// Query
+const users = await User.find({age: {$gte: 18}});
+const user = await User.findById(userId);
+await User.findByIdAndUpdate(userId, {age: 26});
+await User.findByIdAndDelete(userId);</code></pre>
+                                    </div>
+                                </div>
+
+                                <div class="mt-4">
+                                    <h4 class="fw-bold mb-3">MERN Stack Benefits</h4>
+                                    <div class="row g-3">
+                                        <div class="col-md-6">
+                                            <ul class="list-unstyled">
+                                                <li class="mb-2">
+                                                    <i class="fas fa-code text-success me-2"></i>
+                                                    <strong>JavaScript Everywhere:</strong> Single language across the stack
+                                                </li>
+                                                <li class="mb-2">
+                                                    <i class="fas fa-database text-primary me-2"></i>
+                                                    <strong>JSON Native:</strong> Seamless data flow from database to frontend
+                                                </li>
+                                                <li class="mb-2">
+                                                    <i class="fas fa-rocket text-warning me-2"></i>
+                                                    <strong>Rapid Development:</strong> Quick prototyping and iteration
+                                                </li>
+                                            </ul>
+                                        </div>
+                                        <div class="col-md-6">
+                                            <ul class="list-unstyled">
+                                                <li class="mb-2">
+                                                    <i class="fas fa-expand-arrows-alt text-info me-2"></i>
+                                                    <strong>Scalable:</strong> Horizontal scaling capabilities
+                                                </li>
+                                                <li class="mb-2">
+                                                    <i class="fas fa-users text-danger me-2"></i>
+                                                    <strong>Community:</strong> Large ecosystem and community support
+                                                </li>
+                                                <li class="mb-2">
+                                                    <i class="fas fa-cloud text-secondary me-2"></i>
+                                                    <strong>Cloud Ready:</strong> Easy deployment to cloud platforms
+                                                </li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-5">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-10 mx-auto">
+                        <h2 class="text-center fw-bold mb-5 fade-in">Advanced MongoDB Features</h2>
+                        
+                        <div class="row g-4">
+                            <div class="col-lg-4">
+                                <div class="card h-100 border-0 shadow-sm fade-in">
+                                    <div class="card-body text-center">
+                                        <i class="fas fa-search fa-3x text-primary mb-3"></i>
+                                        <h5 class="card-title">Indexing</h5>
+                                        <p class="card-text">
+                                            Improve query performance with various index types including single field, 
+                                            compound, text, and geospatial indexes.
+                                        </p>
+                                        <div class="bg-light p-2 rounded">
+                                            <code>db.users.createIndex({email: 1})</code>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="col-lg-4">
+                                <div class="card h-100 border-0 shadow-sm fade-in">
+                                    <div class="card-body text-center">
+                                        <i class="fas fa-project-diagram fa-3x text-success mb-3"></i>
+                                        <h5 class="card-title">Aggregation</h5>
+                                        <p class="card-text">
+                                            Process data with powerful aggregation pipelines for complex data transformations, 
+                                            grouping, and analytics.
+                                        </p>
+                                        <div class="bg-light p-2 rounded">
+                                            <code>db.users.aggregate([{$group: ...}])</code>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="col-lg-4">
+                                <div class="card h-100 border-0 shadow-sm fade-in">
+                                    <div class="card-body text-center">
+                                        <i class="fas fa-layer-group fa-3x text-warning mb-3"></i>
+                                        <h5 class="card-title">Sharding</h5>
+                                        <p class="card-text">
+                                            Distribute data across multiple machines for horizontal scaling and 
+                                            handling large datasets efficiently.
+                                        </p>
+                                        <div class="bg-light p-2 rounded">
+                                            <code>sh.enableSharding("mydb")</code>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 mb-4">
+                    <h5><i class="fas fa-code me-2"></i>Portfolio</h5>
+                    <p class="text-muted">A comprehensive showcase of full stack development skills.</p>
+                </div>
+                <div class="col-lg-2 col-md-3 mb-4">
+                    <h6>Technologies</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="../html.html">HTML</a></li>
+                        <li><a href="../css.html">CSS</a></li>
+                        <li><a href="../bootstrap.html">Bootstrap</a></li>
+                        <li><a href="../javascript.html">JavaScript</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2 col-md-3 mb-4">
+                    <h6>Backend</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="index.html">Databases</a></li>
+                        <li><a href="mongodb.html">MongoDB</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2 col-md-3 mb-4">
+                    <h6>Portfolio</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="../projects.html">Projects</a></li>
+                        <li><a href="../about.html">About</a></li>
+                        <li><a href="../contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2 col-md-3 mb-4">
+                    <h6>Resources</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="#" onclick="window.print()">Print Version</a></li>
+                    </ul>
+                </div>
+            </div>
+            <hr class="my-4">
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <p class="text-muted mb-0">&copy; 2025 Portfolio.</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <small class="text-muted">Designed for accessibility and performance</small>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <button class="back-to-top" aria-label="Back to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="../assets/js/main.js"></script>
+</body>
+</html>

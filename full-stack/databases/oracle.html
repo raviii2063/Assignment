@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Oracle Database - Enterprise-grade relational database with advanced features">
+    <meta name="keywords" content="Oracle Database, enterprise database, PL/SQL, ACID, relational database">
+    <meta name="author" content="Ravi Pandey">
+    
+    <title>Oracle Database - Ravi Pandey Portfolio</title>
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../../assets/css/styles.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-light fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="../../index.html">
+                <i class="fas fa-code me-2"></i>Ravi Pandey
+            </a>
+            
+            <div class="d-flex align-items-center order-lg-3">
+                <button class="theme-toggle me-3" type="button" aria-label="Toggle dark mode">
+                    <i class="fas fa-moon"></i>
+                </button>
+                
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+            </div>
+            
+            <div class="collapse navbar-collapse order-lg-2" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="../../index.html">Home</a></li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle active" href="#" id="fullStackDropdown" role="button" data-bs-toggle="dropdown">Full Stack</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="../index.html">Overview</a></li>
+                            <li><a class="dropdown-item" href="../frontend.html">Frontend</a></li>
+                            <li><a class="dropdown-item" href="../backend.html">Backend</a></li>
+                            <li class="dropdown-divider"></li>
+                            <li class="dropdown-submenu">
+                                <a class="dropdown-item dropdown-toggle active" href="index.html">Databases</a>
+                                <ul class="dropdown-menu">
+                                    <li><a class="dropdown-item" href="index.html">Overview</a></li>
+                                    <li><a class="dropdown-item" href="sql.html">SQL</a></li>
+                                    <li><a class="dropdown-item" href="nosql.html">NoSQL</a></li>
+                                    <li><a class="dropdown-item" href="mongodb.html">MongoDB</a></li>
+                                    <li><a class="dropdown-item" href="postgresql.html">PostgreSQL</a></li>
+                                    <li><a class="dropdown-item" href="mysql.html">MySQL</a></li>
+                                    <li><a class="dropdown-item active" href="oracle.html">Oracle</a></li>
+                                    <li><a class="dropdown-item" href="firebase.html">Firebase</a></li>
+                                </ul>
+                            </li>
+                        </ul>
+                    </li>
+                    <li class="nav-item"><a class="nav-link" href="../../html.html">HTML</a></li>
+                    <li class="nav-item"><a class="nav-link" href="../../css.html">CSS</a></li>
+                    <li class="nav-item"><a class="nav-link" href="../../bootstrap.html">Bootstrap</a></li>
+                    <li class="nav-item"><a class="nav-link" href="../../javascript.html">JavaScript</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main id="main-content" class="pt-5">
+        <div class="container mt-4">
+            <nav aria-label="breadcrumb">
+                <ol class="breadcrumb">
+                    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+                    <li class="breadcrumb-item"><a href="../index.html">Full Stack</a></li>
+                    <li class="breadcrumb-item"><a href="index.html">Databases</a></li>
+                    <li class="breadcrumb-item active" aria-current="page">Oracle</li>
+                </ol>
+            </nav>
+        </div>
+
+        <section class="py-5">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-8 mx-auto text-center">
+                        <h1 class="display-4 fw-bold mb-4 fade-in">
+                            <i class="fas fa-building text-danger me-3"></i>Oracle Database
+                        </h1>
+                        <p class="lead text-muted fade-in">
+                            Enterprise-grade relational database management system
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-4">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-10 mx-auto">
+                        <div class="card border-0 shadow-sm fade-in">
+                            <div class="card-body p-5">
+                                <h2 class="h3 fw-bold mb-4">What is Oracle Database?</h2>
+                                <p class="mb-4">
+                                    Oracle Database is a multi-model database management system produced by Oracle Corporation. 
+                                    It's one of the most widely used enterprise database systems, known for its robustness, 
+                                    scalability, and comprehensive feature set. Oracle Database supports both SQL and NoSQL 
+                                    data models and is designed for mission-critical applications.
+                                </p>
+                                
+                                <p class="mb-4">
+                                    Oracle Database offers advanced features like Real Application Clusters (RAC), 
+                                    Automatic Storage Management (ASM), and comprehensive security features. It's particularly 
+                                    popular in large enterprises for data warehousing, OLTP systems, and mixed workloads.
+                                </p>
+
+                                <div class="row g-4 mt-4">
+                                    <div class="col-md-3 text-center">
+                                        <i class="fas fa-shield-alt fa-3x text-success mb-3"></i>
+                                        <h6>Enterprise Security</h6>
+                                        <p class="text-muted small">Advanced security features</p>
+                                    </div>
+                                    <div class="col-md-3 text-center">
+                                        <i class="fas fa-layer-group fa-3x text-primary mb-3"></i>
+                                        <h6>High Availability</h6>
+                                        <p class="text-muted small">99.99% uptime</p>
+                                    </div>
+                                    <div class="col-md-3 text-center">
+                                        <i class="fas fa-expand-arrows-alt fa-3x text-warning mb-3"></i>
+                                        <h6>Scalability</h6>
+                                        <p class="text-muted small">Massive scale support</p>
+                                    </div>
+                                    <div class="col-md-3 text-center">
+                                        <i class="fas fa-cogs fa-3x text-info mb-3"></i>
+                                        <h6>Advanced Features</h6>
+                                        <p class="text-muted small">Rich functionality</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-5 bg-light">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-10 mx-auto">
+                        <h2 class="text-center fw-bold mb-5 fade-in">Key Features</h2>
+                        
+                        <div class="row g-4">
+                            <div class="col-lg-6">
+                                <div class="card h-100 border-0 shadow-sm fade-in">
+                                    <div class="card-body">
+                                        <h4 class="card-title text-primary mb-3">
+                                            <i class="fas fa-database me-2"></i>Core Database Features
+                                        </h4>
+                                        <ul class="list-unstyled mb-3">
+                                            <li><i class="fas fa-check text-success me-2"></i>ACID compliance</li>
+                                            <li><i class="fas fa-check text-success me-2"></i>Multi-version concurrency control</li>
+                                            <li><i class="fas fa-check text-success me-2"></i>Advanced SQL support</li>
+                                            <li><i class="fas fa-check text-success me-2"></i>PL/SQL programming language</li>
+                                            <li><i class="fas fa-check text-success me-2"></i>Stored procedures and functions</li>
+                                            <li><i class="fas fa-check text-success me-2"></i>Triggers and packages</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="col-lg-6">
+                                <div class="card h-100 border-0 shadow-sm fade-in">
+                                    <div class="card-body">
+                                        <h4 class="card-title text-success mb-3">
+                                            <i class="fas fa-layer-group me-2"></i>High Availability
+                                        </h4>
+                                        <ul class="list-unstyled mb-3">
+                                            <li><i class="fas fa-check text-success me-2"></i>Real Application Clusters (RAC)</li>
+                                            <li><i class="fas fa-check text-success me-2"></i>Data Guard for disaster recovery</li>
+                                            <li><i class="fas fa-check text-success me-2"></i>Automatic failover</li>
+                                            <li><i class="fas fa-check text-success me-2"></i>Online maintenance operations</li>
+                                            <li><i class="fas fa-check text-success me-2"></i>Flashback technology</li>
+                                            <li><i class="fas fa-check text-success me-2"></i>Backup and recovery</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-5">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-10 mx-auto">
+                        <h2 class="text-center fw-bold mb-5 fade-in">PL/SQL Programming</h2>
+                        
+                        <div class="card border-0 shadow-sm fade-in">
+                            <div class="card-body p-5">
+                                <div class="row g-4">
+                                    <div class="col-lg-6">
+                                        <h4 class="fw-bold mb-3">Stored Procedure Example</h4>
+                                        <pre class="bg-dark text-light p-4 rounded"><code>CREATE OR REPLACE PROCEDURE add_user(
+    p_name IN VARCHAR2,
+    p_email IN VARCHAR2,
+    p_age IN NUMBER,
+    p_institution IN VARCHAR2,
+    p_user_id OUT NUMBER
+) AS
+BEGIN
+    INSERT INTO users (name, email, age, institution, created_at)
+    VALUES (p_name, p_email, p_age, p_institution, SYSDATE)
+    RETURNING id INTO p_user_id;
+    
+    COMMIT;
+    
+    DBMS_OUTPUT.PUT_LINE('User added with ID: ' || p_user_id);
+EXCEPTION
+    WHEN DUP_VAL_ON_INDEX THEN
+        RAISE_APPLICATION_ERROR(-20001, 'Email already exists');
+    WHEN OTHERS THEN
+        ROLLBACK;
+        RAISE;
+END add_user;</code></pre>
+                                    </div>
+                                    
+                                    <div class="col-lg-6">
+                                        <h4 class="fw-bold mb-3">Function and Package</h4>
+                                        <pre class="bg-dark text-light p-4 rounded"><code>-- Function
+CREATE OR REPLACE FUNCTION get_user_count(
+    p_institution VARCHAR2
+) RETURN NUMBER AS
+    v_count NUMBER;
+BEGIN
+    SELECT COUNT(*)
+    INTO v_count
+    FROM users
+    WHERE institution = p_institution;
+    
+    RETURN v_count;
+END get_user_count;
+
+-- Package specification
+CREATE OR REPLACE PACKAGE user_pkg AS
+    PROCEDURE add_user(p_name VARCHAR2, p_email VARCHAR2);
+    FUNCTION get_user_by_email(p_email VARCHAR2) RETURN users%ROWTYPE;
+    PROCEDURE update_user_age(p_email VARCHAR2, p_new_age NUMBER);
+END user_pkg;
+
+-- Usage
+DECLARE
+    v_user_id NUMBER;
+    v_count NUMBER;
+BEGIN
+    add_user('Ravi Pandey', 'ravi@example.com', 22, 'ISMT Butwal', v_user_id);
+    v_count := get_user_count('ISMT Butwal');
+    DBMS_OUTPUT.PUT_LINE('Total users: ' || v_count);
+END;</code></pre>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-5 bg-light">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-10 mx-auto">
+                        <div class="card border-0 shadow-sm fade-in">
+                            <div class="card-body p-5">
+                                <h2 class="h3 fw-bold mb-4 text-center">Oracle vs Other Enterprise Databases</h2>
+                                
+                                <div class="table-responsive">
+                                    <table class="table table-striped">
+                                        <thead class="table-dark">
+                                            <tr>
+                                                <th>Feature</th>
+                                                <th>Oracle</th>
+                                                <th>SQL Server</th>
+                                                <th>DB2</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody>
+                                            <tr>
+                                                <td><strong>Platform Support</strong></td>
+                                                <td>Multi-platform</td>
+                                                <td>Windows/Linux</td>
+                                                <td>Multi-platform</td>
+                                            </tr>
+                                            <tr>
+                                                <td><strong>Clustering</strong></td>
+                                                <td>RAC (shared storage)</td>
+                                                <td>Always On</td>
+                                                <td>pureScale</td>
+                                            </tr>
+                                            <tr>
+                                                <td><strong>Programming Language</strong></td>
+                                                <td>PL/SQL</td>
+                                                <td>T-SQL</td>
+                                                <td>SQL PL</td>
+                                            </tr>
+                                            <tr>
+                                                <td><strong>JSON Support</strong></td>
+                                                <td>Native JSON</td>
+                                                <td>Native JSON</td>
+                                                <td>JSON support</td>
+                                            </tr>
+                                            <tr>
+                                                <td><strong>Market Position</strong></td>
+                                                <td>Leader</td>
+                                                <td>Strong</td>
+                                                <td>Niche</td>
+                                            </tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 mb-4">
+                    <h5><i class="fas fa-code me-2"></i>Ravi Pandey</h5>
+                    <p class="text-muted">ISMT Butwal | Affiliated with University of Sunderland</p>
+                </div>
+                <div class="col-lg-2 col-md-3 mb-4">
+                    <h6>Technologies</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="../../html.html">HTML</a></li>
+                        <li><a href="../../css.html">CSS</a></li>
+                        <li><a href="../../bootstrap.html">Bootstrap</a></li>
+                        <li><a href="../../javascript.html">JavaScript</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2 col-md-3 mb-4">
+                    <h6>Databases</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="sql.html">SQL</a></li>
+                        <li><a href="nosql.html">NoSQL</a></li>
+                        <li><a href="mongodb.html">MongoDB</a></li>
+                        <li><a href="postgresql.html">PostgreSQL</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2 col-md-3 mb-4">
+                    <h6>Portfolio</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="../../about.html">About</a></li>
+                        <li><a href="../../contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2 col-md-3 mb-4">
+                    <h6>Resources</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="#" onclick="window.print()">Print Version</a></li>
+                    </ul>
+                </div>
+            </div>
+            <hr class="my-4">
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <p class="text-muted mb-0">&copy; 2024 Ravi Pandey, ISMT Butwal (Affiliated with University of Sunderland)</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <small class="text-muted">Designed for accessibility and performance</small>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="../../assets/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,158 @@
+{
+  "projects": [
+    {
+      "id": 1,
+      "title": "E-Commerce Platform",
+      "description": "A full-featured online shopping platform with user authentication, product catalog, shopping cart, payment integration, and admin dashboard.",
+      "category": "fullstack",
+      "technologies": ["React", "Node.js", "Express", "MongoDB", "Stripe API"],
+      "features": [
+        "User registration & authentication",
+        "Product search & filtering",
+        "Shopping cart & checkout",
+        "Payment processing",
+        "Admin panel"
+      ],
+      "demoUrl": "#",
+      "codeUrl": "#",
+      "image": "ecommerce-platform.jpg",
+      "status": "completed",
+      "startDate": "2023-08-01",
+      "endDate": "2023-11-15"
+    },
+    {
+      "id": 2,
+      "title": "Task Management App",
+      "description": "A responsive task management application with drag-and-drop functionality, priority levels, due dates, and local storage persistence.",
+      "category": "frontend",
+      "technologies": ["JavaScript", "HTML5", "CSS3", "Bootstrap", "Local Storage"],
+      "features": [
+        "Drag & drop interface",
+        "Priority & due date management",
+        "Category filtering",
+        "Data persistence",
+        "Responsive design"
+      ],
+      "demoUrl": "#",
+      "codeUrl": "#",
+      "image": "task-management.jpg",
+      "status": "completed",
+      "startDate": "2023-06-01",
+      "endDate": "2023-07-15"
+    },
+    {
+      "id": 3,
+      "title": "Weather Dashboard",
+      "description": "A modern weather application with current conditions, 5-day forecast, location search, and beautiful weather animations.",
+      "category": "frontend",
+      "technologies": ["JavaScript", "HTML5", "CSS3", "Weather API", "Geolocation"],
+      "features": [
+        "Current weather conditions",
+        "5-day weather forecast",
+        "Location-based weather",
+        "Search by city name",
+        "Weather animations"
+      ],
+      "demoUrl": "#",
+      "codeUrl": "#",
+      "image": "weather-dashboard.jpg",
+      "status": "completed",
+      "startDate": "2023-04-01",
+      "endDate": "2023-05-01"
+    },
+    {
+      "id": 4,
+      "title": "RESTful Blog API",
+      "description": "A comprehensive REST API for a blog platform with user authentication, CRUD operations, comment system, and comprehensive documentation.",
+      "category": "backend",
+      "technologies": ["Node.js", "Express", "MongoDB", "JWT", "Swagger"],
+      "features": [
+        "JWT authentication",
+        "CRUD operations",
+        "Comment system",
+        "API documentation",
+        "Error handling"
+      ],
+      "demoUrl": "#",
+      "codeUrl": "#",
+      "image": "blog-api.jpg",
+      "status": "completed",
+      "startDate": "2023-02-01",
+      "endDate": "2023-03-15"
+    },
+    {
+      "id": 5,
+      "title": "Social Media Dashboard",
+      "description": "A comprehensive dashboard for managing multiple social media accounts with analytics, post scheduling, and real-time engagement metrics.",
+      "category": "fullstack",
+      "technologies": ["React", "Node.js", "Express", "PostgreSQL", "Chart.js"],
+      "features": [
+        "Multi-platform integration",
+        "Analytics & reporting",
+        "Post scheduling",
+        "Real-time metrics",
+        "Team collaboration"
+      ],
+      "demoUrl": "#",
+      "codeUrl": "#",
+      "image": "social-dashboard.jpg",
+      "status": "completed",
+      "startDate": "2023-09-01",
+      "endDate": "2024-01-15"
+    },
+    {
+      "id": 6,
+      "title": "Recipe Mobile App",
+      "description": "A cross-platform mobile application for discovering, saving, and sharing recipes with offline support and meal planning features.",
+      "category": "mobile",
+      "technologies": ["React Native", "Node.js", "Firebase", "SQLite", "Recipe API"],
+      "features": [
+        "Recipe search & discovery",
+        "Offline recipe storage",
+        "Meal planning calendar",
+        "Shopping list generator",
+        "Social sharing"
+      ],
+      "demoUrl": "#",
+      "codeUrl": "#",
+      "image": "recipe-app.jpg",
+      "status": "in-progress",
+      "startDate": "2024-01-01",
+      "endDate": null
+    }
+  ],
+  "categories": [
+    {
+      "id": "all",
+      "name": "All Projects",
+      "count": 6
+    },
+    {
+      "id": "frontend",
+      "name": "Frontend",
+      "count": 2
+    },
+    {
+      "id": "backend",
+      "name": "Backend",
+      "count": 1
+    },
+    {
+      "id": "fullstack",
+      "name": "Full Stack",
+      "count": 2
+    },
+    {
+      "id": "mobile",
+      "name": "Mobile",
+      "count": 1
+    }
+  ],
+  "stats": {
+    "totalProjects": 6,
+    "completedProjects": 5,
+    "inProgressProjects": 1,
+    "totalTechnologies": 15,
+    "mostUsedTechnology": "JavaScript"
+  }
+}

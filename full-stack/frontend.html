@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Frontend Development - Core technologies, frameworks, and best practices for creating user interfaces">
+    <meta name="keywords" content="frontend development, HTML, CSS, JavaScript, React, Angular, Vue, UI/UX">
+    <meta name="author" content="Ravi Pandey">
+    
+    <title>Frontend Development - Ravi Pandey Portfolio</title>
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../assets/css/styles.css">
+</head>
+<body>
+    <a href="#main-content" class="sr-only sr-only-focusable">Skip to main content</a>
+    
+    <nav class="navbar navbar-expand-lg navbar-light fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="../index.html">
+                <i class="fas fa-code me-2"></i>Ravi Pandey
+            </a>
+            
+            <div class="d-flex align-items-center order-lg-3">
+                <button class="theme-toggle me-3" type="button" aria-label="Toggle dark mode">
+                    <i class="fas fa-moon"></i>
+                </button>
+                
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+            </div>
+            
+            <div class="collapse navbar-collapse order-lg-2" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="../index.html">Home</a></li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle active" href="#" id="fullStackDropdown" role="button" data-bs-toggle="dropdown">Full Stack</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="index.html">Overview</a></li>
+                            <li><a class="dropdown-item active" href="frontend.html">Frontend</a></li>
+                            <li><a class="dropdown-item" href="backend.html">Backend</a></li>
+                            <li class="dropdown-divider"></li>
+                            <li class="dropdown-submenu">
+                                <a class="dropdown-item dropdown-toggle" href="databases/index.html">Databases</a>
+                            </li>
+                        </ul>
+                    </li>
+                    <li class="nav-item"><a class="nav-link" href="../html.html">HTML</a></li>
+                    <li class="nav-item"><a class="nav-link" href="../css.html">CSS</a></li>
+                    <li class="nav-item"><a class="nav-link" href="../bootstrap.html">Bootstrap</a></li>
+                    <li class="nav-item"><a class="nav-link" href="../javascript.html">JavaScript</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main id="main-content" class="pt-5">
+        <div class="container mt-4">
+            <nav aria-label="breadcrumb">
+                <ol class="breadcrumb">
+                    <li class="breadcrumb-item"><a href="../index.html">Home</a></li>
+                    <li class="breadcrumb-item"><a href="index.html">Full Stack</a></li>
+                    <li class="breadcrumb-item active" aria-current="page">Frontend</li>
+                </ol>
+            </nav>
+        </div>
+
+        <section class="py-5">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-8 mx-auto text-center">
+                        <h1 class="display-4 fw-bold mb-4 fade-in">
+                            <i class="fas fa-desktop text-primary me-3"></i>Frontend Development
+                        </h1>
+                        <p class="lead text-muted fade-in">
+                            Creating engaging user interfaces and experiences with modern web technologies
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-4">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-10 mx-auto">
+                        <div class="card border-0 shadow-sm fade-in">
+                            <div class="card-body p-5">
+                                <h2 class="h3 fw-bold mb-4">What is Frontend Development?</h2>
+                                <p class="mb-4">
+                                    Frontend development, also known as client-side development, focuses on creating the 
+                                    user-facing part of web applications. It involves everything users see and interact 
+                                    with in their web browsers, from layout and design to interactive elements and animations.
+                                </p>
+                                
+                                <p class="mb-4">
+                                    Frontend developers are responsible for translating UI/UX designs into functional, 
+                                    responsive, and accessible web interfaces. They work closely with designers and backend 
+                                    developers to create seamless user experiences that work across different devices and browsers.
+                                </p>
+
+                                <div class="row g-4 mt-4">
+                                    <div class="col-md-4 text-center">
+                                        <i class="fas fa-paint-brush fa-3x text-primary mb-3"></i>
+                                        <h5>Visual Design</h5>
+                                        <p class="text-muted">Creating attractive and intuitive user interfaces</p>
+                                    </div>
+                                    <div class="col-md-4 text-center">
+                                        <i class="fas fa-mobile-alt fa-3x text-success mb-3"></i>
+                                        <h5>Responsiveness</h5>
+                                        <p class="text-muted">Ensuring compatibility across all devices</p>
+                                    </div>
+                                    <div class="col-md-4 text-center">
+                                        <i class="fas fa-bolt fa-3x text-warning mb-3"></i>
+                                        <h5>Performance</h5>
+                                        <p class="text-muted">Optimizing for speed and user experience</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-5 bg-light">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-10 mx-auto">
+                        <h2 class="text-center fw-bold mb-5 fade-in">Core Frontend Technologies</h2>
+                        
+                        <div class="row g-4">
+                            <div class="col-lg-4">
+                                <div class="card h-100 border-0 shadow-sm fade-in">
+                                    <div class="card-body text-center">
+                                        <i class="fab fa-html5 fa-4x text-danger mb-3"></i>
+                                        <h4 class="card-title">HTML5</h4>
+                                        <p class="card-text">
+                                            The foundation of web content, providing semantic structure and meaning 
+                                            to web pages. HTML5 introduces new elements for better accessibility and SEO.
+                                        </p>
+                                        <div class="mt-3">
+                                            <span class="badge bg-light text-dark me-1">Semantic Elements</span>
+                                            <span class="badge bg-light text-dark me-1">Forms</span>
+                                            <span class="badge bg-light text-dark">Accessibility</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="col-lg-4">
+                                <div class="card h-100 border-0 shadow-sm fade-in">
+                                    <div class="card-body text-center">
+                                        <i class="fab fa-css3-alt fa-4x text-primary mb-3"></i>
+                                        <h4 class="card-title">CSS3</h4>
+                                        <p class="card-text">
+                                            Styling language that controls the visual presentation of HTML elements. 
+                                            CSS3 adds animations, transitions, and advanced layout capabilities.
+                                        </p>
+                                        <div class="mt-3">
+                                            <span class="badge bg-light text-dark me-1">Flexbox</span>
+                                            <span class="badge bg-light text-dark me-1">Grid</span>
+                                            <span class="badge bg-light text-dark">Animations</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="col-lg-4">
+                                <div class="card h-100 border-0 shadow-sm fade-in">
+                                    <div class="card-body text-center">
+                                        <i class="fab fa-js-square fa-4x text-warning mb-3"></i>
+                                        <h4 class="card-title">JavaScript</h4>
+                                        <p class="card-text">
+                                            Programming language that adds interactivity and dynamic behavior to web pages. 
+                                            Modern JavaScript (ES6+) provides powerful features for complex applications.
+                                        </p>
+                                        <div class="mt-3">
+                                            <span class="badge bg-light text-dark me-1">DOM Manipulation</span>
+                                            <span class="badge bg-light text-dark me-1">Events</span>
+                                            <span class="badge bg-light text-dark">APIs</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-5">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-10 mx-auto">
+                        <h2 class="text-center fw-bold mb-5 fade-in">Popular Frontend Frameworks</h2>
+                        
+                        <div class="row g-4">
+                            <div class="col-lg-4">
+                                <div class="card h-100 border-0 shadow-sm fade-in">
+                                    <div class="card-body">
+                                        <div class="d-flex align-items-center mb-3">
+                                            <i class="fab fa-react fa-2x text-info me-3"></i>
+                                            <h4 class="card-title mb-0">React</h4>
+                                        </div>
+                                        <p class="card-text">
+                                            A JavaScript library for building user interfaces, developed by Facebook. 
+                                            React uses a component-based architecture and virtual DOM for efficient updates.
+                                        </p>
+                                        <h6 class="fw-bold">Key Features:</h6>
+                                        <ul class="list-unstyled">
+                                            <li><i class="fas fa-check text-success me-2"></i>Component-based architecture</li>
+                                            <li><i class="fas fa-check text-success me-2"></i>Virtual DOM for performance</li>
+                                            <li><i class="fas fa-check text-success me-2"></i>Large ecosystem and community</li>
+                                            <li><i class="fas fa-check text-success me-2"></i>JSX syntax</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="col-lg-4">
+                                <div class="card h-100 border-0 shadow-sm fade-in">
+                                    <div class="card-body">
+                                        <div class="d-flex align-items-center mb-3">
+                                            <i class="fab fa-angular fa-2x text-danger me-3"></i>
+                                            <h4 class="card-title mb-0">Angular</h4>
+                                        </div>
+                                        <p class="card-text">
+                                            A comprehensive framework developed by Google for building scalable web applications. 
+                                            Angular provides a complete solution with built-in features and TypeScript support.
+                                        </p>
+                                        <h6 class="fw-bold">Key Features:</h6>
+                                        <ul class="list-unstyled">
+                                            <li><i class="fas fa-check text-success me-2"></i>Full-featured framework</li>
+                                            <li><i class="fas fa-check text-success me-2"></i>TypeScript by default</li>
+                                            <li><i class="fas fa-check text-success me-2"></i>Dependency injection</li>
+                                            <li><i class="fas fa-check text-success me-2"></i>CLI tools</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="col-lg-4">
+                                <div class="card h-100 border-0 shadow-sm fade-in">
+                                    <div class="card-body">
+                                        <div class="d-flex align-items-center mb-3">
+                                            <i class="fab fa-vuejs fa-2x text-success me-3"></i>
+                                            <h4 class="card-title mb-0">Vue.js</h4>
+                                        </div>
+                                        <p class="card-text">
+                                            A progressive JavaScript framework that's easy to learn and integrate. 
+                                            Vue.js offers a gentle learning curve while providing powerful features for complex applications.
+                                        </p>
+                                        <h6 class="fw-bold">Key Features:</h6>
+                                        <ul class="list-unstyled">
+                                            <li><i class="fas fa-check text-success me-2"></i>Progressive adoption</li>
+                                            <li><i class="fas fa-check text-success me-2"></i>Template-based syntax</li>
+                                            <li><i class="fas fa-check text-success me-2"></i>Reactive data binding</li>
+                                            <li><i class="fas fa-check text-success me-2"></i>Easy learning curve</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-5 bg-light">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-10 mx-auto">
+                        <div class="card border-0 shadow-sm fade-in">
+                            <div class="card-body p-5">
+                                <h2 class="h3 fw-bold mb-4 text-center">Interactive UI Demo</h2>
+                                <p class="text-center text-muted mb-4">
+                                    A responsive card grid demonstrating modern frontend techniques
+                                </p>
+                                
+                                <div id="demo-container">
+                                    <div class="row g-3" id="card-grid">
+                                        <div class="col-md-4">
+                                            <div class="demo-card p-3 rounded shadow-sm bg-primary text-white text-center">
+                                                <i class="fas fa-code fa-2x mb-2"></i>
+                                                <h6>Clean Code</h6>
+                                                <small>Maintainable and readable</small>
+                                            </div>
+                                        </div>
+                                        <div class="col-md-4">
+                                            <div class="demo-card p-3 rounded shadow-sm bg-success text-white text-center">
+                                                <i class="fas fa-mobile-alt fa-2x mb-2"></i>
+                                                <h6>Responsive</h6>
+                                                <small>Works on all devices</small>
+                                            </div>
+                                        </div>
+                                        <div class="col-md-4">
+                                            <div class="demo-card p-3 rounded shadow-sm bg-warning text-dark text-center">
+                                                <i class="fas fa-rocket fa-2x mb-2"></i>
+                                                <h6>Fast Loading</h6>
+                                                <small>Optimized performance</small>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="text-center mt-4">
+                                        <button class="btn btn-primary me-2" onclick="addCard()">Add Card</button>
+                                        <button class="btn btn-outline-secondary" onclick="removeCard()">Remove Card</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-5">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-10 mx-auto">
+                        <h2 class="text-center fw-bold mb-5 fade-in">Frontend Best Practices</h2>
+                        
+                        <div class="row g-4">
+                            <div class="col-lg-6">
+                                <div class="card h-100 border-0 shadow-sm fade-in">
+                                    <div class="card-body">
+                                        <h4 class="card-title text-primary mb-3">
+                                            <i class="fas fa-universal-access me-2"></i>Accessibility
+                                        </h4>
+                                        <p class="card-text mb-3">
+                                            Ensure your applications are usable by everyone, including users with disabilities.
+                                        </p>
+                                        <ul class="list-unstyled">
+                                            <li><i class="fas fa-check text-success me-2"></i>Semantic HTML elements</li>
+                                            <li><i class="fas fa-check text-success me-2"></i>ARIA attributes</li>
+                                            <li><i class="fas fa-check text-success me-2"></i>Keyboard navigation</li>
+                                            <li><i class="fas fa-check text-success me-2"></i>Color contrast compliance</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="col-lg-6">
+                                <div class="card h-100 border-0 shadow-sm fade-in">
+                                    <div class="card-body">
+                                        <h4 class="card-title text-success mb-3">
+                                            <i class="fas fa-tachometer-alt me-2"></i>Performance
+                                        </h4>
+                                        <p class="card-text mb-3">
+                                            Optimize your applications for fast loading and smooth user experience.
+                                        </p>
+                                        <ul class="list-unstyled">
+                                            <li><i class="fas fa-check text-success me-2"></i>Image optimization</li>
+                                            <li><i class="fas fa-check text-success me-2"></i>Code splitting</li>
+                                            <li><i class="fas fa-check text-success me-2"></i>Lazy loading</li>
+                                            <li><i class="fas fa-check text-success me-2"></i>Minification and compression</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 mb-4">
+                    <h5><i class="fas fa-code me-2"></i>Ravi Pandey</h5>
+                    <p class="text-muted">ISMT Butwal | Affiliated with University of Sunderland</p>
+                </div>
+                <div class="col-lg-2 col-md-3 mb-4">
+                    <h6>Technologies</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="../html.html">HTML</a></li>
+                        <li><a href="../css.html">CSS</a></li>
+                        <li><a href="../bootstrap.html">Bootstrap</a></li>
+                        <li><a href="../javascript.html">JavaScript</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2 col-md-3 mb-4">
+                    <h6>Full Stack</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="index.html">Overview</a></li>
+                        <li><a href="frontend.html">Frontend</a></li>
+                        <li><a href="backend.html">Backend</a></li>
+                        <li><a href="databases/index.html">Databases</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2 col-md-3 mb-4">
+                    <h6>Portfolio</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="../about.html">About</a></li>
+                        <li><a href="../contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2 col-md-3 mb-4">
+                    <h6>Resources</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="#" onclick="window.print()">Print Version</a></li>
+                    </ul>
+                </div>
+            </div>
+            <hr class="my-4">
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <p class="text-muted mb-0">&copy; 2024 Ravi Pandey, ISMT Butwal (Affiliated with University of Sunderland)</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <small class="text-muted">Designed for accessibility and performance</small>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <button class="back-to-top" aria-label="Back to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="../assets/js/main.js"></script>
+    
+    <script>
+        // Demo functionality for interactive UI
+        let cardCount = 3;
+        const colors = ['primary', 'success', 'warning', 'info', 'danger', 'secondary'];
+        const icons = ['code', 'mobile-alt', 'rocket', 'star', 'heart', 'thumbs-up'];
+        const titles = ['Clean Code', 'Responsive', 'Fast Loading', 'User Friendly', 'Secure', 'Modern'];
+        const descriptions = ['Maintainable and readable', 'Works on all devices', 'Optimized performance', 'Intuitive interface', 'Protected data', 'Latest technologies'];
+
+        function addCard() {
+            const grid = document.getElementById('card-grid');
+            const colorIndex = cardCount % colors.length;
+            const iconIndex = cardCount % icons.length;
+            const titleIndex = cardCount % titles.length;
+            const descIndex = cardCount % descriptions.length;
+            
+            const newCard = document.createElement('div');
+            newCard.className = 'col-md-4';
+            newCard.innerHTML = `
+                <div class="demo-card p-3 rounded shadow-sm bg-${colors[colorIndex]} ${colors[colorIndex] === 'warning' ? 'text-dark' : 'text-white'} text-center">
+                    <i class="fas fa-${icons[iconIndex]} fa-2x mb-2"></i>
+                    <h6>${titles[titleIndex]}</h6>
+                    <small>${descriptions[descIndex]}</small>
+                </div>
+            `;
+            
+            grid.appendChild(newCard);
+            cardCount++;
+        }
+
+        function removeCard() {
+            const grid = document.getElementById('card-grid');
+            if (grid.children.length > 1) {
+                grid.removeChild(grid.lastElementChild);
+                cardCount--;
+            }
+        }
+    </script>
+</body>
+</html>

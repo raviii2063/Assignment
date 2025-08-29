@@ -1,0 +1,635 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="PostgreSQL - Advanced open-source relational database with JSON support and enterprise features">
+    <meta name="keywords" content="PostgreSQL, SQL database, ACID, JSON, full-stack development, relational database">
+    <meta name="author" content="Ravi Pandey">
+    
+    <title>PostgreSQL - Ravi Pandey Portfolio</title>
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../../assets/css/styles.css">
+</head>
+<body>
+    <a href="#main-content" class="sr-only sr-only-focusable">Skip to main content</a>
+    
+    <nav class="navbar navbar-expand-lg navbar-light fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="../../index.html">
+                <i class="fas fa-code me-2"></i>Ravi Pandey
+            </a>
+            
+            <div class="d-flex align-items-center order-lg-3">
+                <button class="theme-toggle me-3" type="button" aria-label="Toggle dark mode">
+                    <i class="fas fa-moon"></i>
+                </button>
+                
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+            </div>
+            
+            <div class="collapse navbar-collapse order-lg-2" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="../../index.html">Home</a></li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle active" href="#" id="fullStackDropdown" role="button" data-bs-toggle="dropdown">Full Stack</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="../index.html">Overview</a></li>
+                            <li><a class="dropdown-item" href="../frontend.html">Frontend</a></li>
+                            <li><a class="dropdown-item" href="../backend.html">Backend</a></li>
+                            <li class="dropdown-divider"></li>
+                            <li class="dropdown-submenu">
+                                <a class="dropdown-item dropdown-toggle active" href="index.html">Databases</a>
+                                <ul class="dropdown-menu">
+                                    <li><a class="dropdown-item" href="index.html">Overview</a></li>
+                                    <li><a class="dropdown-item" href="sql.html">SQL</a></li>
+                                    <li><a class="dropdown-item" href="nosql.html">NoSQL</a></li>
+                                    <li><a class="dropdown-item" href="mongodb.html">MongoDB</a></li>
+                                    <li><a class="dropdown-item active" href="postgresql.html">PostgreSQL</a></li>
+                                    <li><a class="dropdown-item" href="mysql.html">MySQL</a></li>
+                                    <li><a class="dropdown-item" href="oracle.html">Oracle</a></li>
+                                    <li><a class="dropdown-item" href="firebase.html">Firebase</a></li>
+                                </ul>
+                            </li>
+                        </ul>
+                    </li>
+                    <li class="nav-item"><a class="nav-link" href="../../html.html">HTML</a></li>
+                    <li class="nav-item"><a class="nav-link" href="../../css.html">CSS</a></li>
+                    <li class="nav-item"><a class="nav-link" href="../../bootstrap.html">Bootstrap</a></li>
+                    <li class="nav-item"><a class="nav-link" href="../../javascript.html">JavaScript</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main id="main-content" class="pt-5">
+        <div class="container mt-4">
+            <nav aria-label="breadcrumb">
+                <ol class="breadcrumb">
+                    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+                    <li class="breadcrumb-item"><a href="../index.html">Full Stack</a></li>
+                    <li class="breadcrumb-item"><a href="index.html">Databases</a></li>
+                    <li class="breadcrumb-item active" aria-current="page">PostgreSQL</li>
+                </ol>
+            </nav>
+        </div>
+
+        <section class="py-5">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-8 mx-auto text-center">
+                        <h1 class="display-4 fw-bold mb-4 fade-in">
+                            <i class="fas fa-elephant text-primary me-3"></i>PostgreSQL
+                        </h1>
+                        <p class="lead text-muted fade-in">
+                            The world's most advanced open-source relational database
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-4">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-10 mx-auto">
+                        <div class="card border-0 shadow-sm fade-in">
+                            <div class="card-body p-5">
+                                <h2 class="h3 fw-bold mb-4">What is PostgreSQL?</h2>
+                                <p class="mb-4">
+                                    PostgreSQL (often called "Postgres") is a powerful, open-source object-relational 
+                                    database system with over 35 years of active development. It has earned a strong 
+                                    reputation for reliability, feature robustness, and performance, making it a popular 
+                                    choice for enterprise applications and full-stack development.
+                                </p>
+                                
+                                <p class="mb-4">
+                                    PostgreSQL combines the reliability of traditional SQL databases with modern features 
+                                    like JSON support, full-text search, and advanced indexing. It's ACID-compliant, 
+                                    supports complex queries, and offers extensive customization through extensions and 
+                                    custom data types.
+                                </p>
+
+                                <div class="row g-4 mt-4">
+                                    <div class="col-md-3 text-center">
+                                        <i class="fas fa-shield-alt fa-3x text-success mb-3"></i>
+                                        <h6>ACID Compliant</h6>
+                                        <p class="text-muted small">Full transaction support</p>
+                                    </div>
+                                    <div class="col-md-3 text-center">
+                                        <i class="fas fa-code-branch fa-3x text-primary mb-3"></i>
+                                        <h6>Open Source</h6>
+                                        <p class="text-muted small">Free and extensible</p>
+                                    </div>
+                                    <div class="col-md-3 text-center">
+                                        <i class="fas fa-file-code fa-3x text-warning mb-3"></i>
+                                        <h6>JSON Support</h6>
+                                        <p class="text-muted small">NoSQL capabilities</p>
+                                    </div>
+                                    <div class="col-md-3 text-center">
+                                        <i class="fas fa-expand-arrows-alt fa-3x text-info mb-3"></i>
+                                        <h6>Scalable</h6>
+                                        <p class="text-muted small">Enterprise-ready</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-5 bg-light">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-10 mx-auto">
+                        <h2 class="text-center fw-bold mb-5 fade-in">Key Features</h2>
+                        
+                        <div class="row g-4">
+                            <div class="col-lg-6">
+                                <div class="card h-100 border-0 shadow-sm fade-in">
+                                    <div class="card-body">
+                                        <h4 class="card-title text-primary mb-3">
+                                            <i class="fas fa-database me-2"></i>Advanced SQL Features
+                                        </h4>
+                                        <ul class="list-unstyled mb-3">
+                                            <li><i class="fas fa-check text-success me-2"></i>Complex queries with CTEs</li>
+                                            <li><i class="fas fa-check text-success me-2"></i>Window functions</li>
+                                            <li><i class="fas fa-check text-success me-2"></i>Advanced indexing (B-tree, Hash, GiST, GIN)</li>
+                                            <li><i class="fas fa-check text-success me-2"></i>Full-text search</li>
+                                            <li><i class="fas fa-check text-success me-2"></i>Stored procedures and functions</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="col-lg-6">
+                                <div class="card h-100 border-0 shadow-sm fade-in">
+                                    <div class="card-body">
+                                        <h4 class="card-title text-success mb-3">
+                                            <i class="fas fa-file-code me-2"></i>JSON & NoSQL Features
+                                        </h4>
+                                        <ul class="list-unstyled mb-3">
+                                            <li><i class="fas fa-check text-success me-2"></i>Native JSON and JSONB data types</li>
+                                            <li><i class="fas fa-check text-success me-2"></i>JSON operators and functions</li>
+                                            <li><i class="fas fa-check text-success me-2"></i>GIN indexes for JSON</li>
+                                            <li><i class="fas fa-check text-success me-2"></i>Document-style queries</li>
+                                            <li><i class="fas fa-check text-success me-2"></i>Hybrid relational-document model</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="col-lg-6">
+                                <div class="card h-100 border-0 shadow-sm fade-in">
+                                    <div class="card-body">
+                                        <h4 class="card-title text-warning mb-3">
+                                            <i class="fas fa-cogs me-2"></i>Extensibility
+                                        </h4>
+                                        <ul class="list-unstyled mb-3">
+                                            <li><i class="fas fa-check text-success me-2"></i>Custom data types</li>
+                                            <li><i class="fas fa-check text-success me-2"></i>User-defined functions</li>
+                                            <li><i class="fas fa-check text-success me-2"></i>Extensions (PostGIS, pg_stat_statements)</li>
+                                            <li><i class="fas fa-check text-success me-2"></i>Multiple programming languages</li>
+                                            <li><i class="fas fa-check text-success me-2"></i>Custom operators and aggregates</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="col-lg-6">
+                                <div class="card h-100 border-0 shadow-sm fade-in">
+                                    <div class="card-body">
+                                        <h4 class="card-title text-info mb-3">
+                                            <i class="fas fa-shield-alt me-2"></i>Enterprise Features
+                                        </h4>
+                                        <ul class="list-unstyled mb-3">
+                                            <li><i class="fas fa-check text-success me-2"></i>Multi-version concurrency control (MVCC)</li>
+                                            <li><i class="fas fa-check text-success me-2"></i>Point-in-time recovery</li>
+                                            <li><i class="fas fa-check text-success me-2"></i>Streaming replication</li>
+                                            <li><i class="fas fa-check text-success me-2"></i>Row-level security</li>
+                                            <li><i class="fas fa-check text-success me-2"></i>Tablespaces and partitioning</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-5">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-10 mx-auto">
+                        <h2 class="text-center fw-bold mb-5 fade-in">PostgreSQL in Full Stack Development</h2>
+                        
+                        <div class="card border-0 shadow-sm fade-in">
+                            <div class="card-body p-5">
+                                <div class="row g-4">
+                                    <div class="col-lg-6">
+                                        <h4 class="fw-bold mb-3">Node.js Integration</h4>
+                                        <pre class="bg-dark text-light p-4 rounded"><code>const { Pool } = require('pg');
+
+// Database connection
+const pool = new Pool({
+  user: 'ravi',
+  host: 'localhost',
+  database: 'portfolio',
+  password: 'password',
+  port: 5432,
+});
+
+// Create users table
+const createUsersTable = `
+  CREATE TABLE IF NOT EXISTS users (
+    id SERIAL PRIMARY KEY,
+    name VARCHAR(100) NOT NULL,
+    email VARCHAR(100) UNIQUE NOT NULL,
+    age INTEGER CHECK (age >= 0),
+    education JSONB,
+    skills TEXT[],
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+  );
+`;
+
+await pool.query(createUsersTable);
+
+// Insert user with JSON data
+const insertUser = `
+  INSERT INTO users (name, email, age, education, skills)
+  VALUES ($1, $2, $3, $4, $5)
+  RETURNING *;
+`;
+
+const userData = {
+  name: 'Ravi Pandey',
+  email: 'ravi@example.com',
+  age: 22,
+  education: {
+    institution: 'ISMT Butwal',
+    affiliation: 'University of Sunderland',
+    degree: 'Computer Science'
+  },
+  skills: ['JavaScript', 'PostgreSQL', 'Node.js']
+};
+
+const result = await pool.query(insertUser, [
+  userData.name,
+  userData.email,
+  userData.age,
+  userData.education,
+  userData.skills
+]);</code></pre>
+                                    </div>
+                                    
+                                    <div class="col-lg-6">
+                                        <h4 class="fw-bold mb-3">Advanced Queries</h4>
+                                        <pre class="bg-dark text-light p-4 rounded"><code>-- Query JSON data
+SELECT name, education->>'institution' as institution
+FROM users 
+WHERE education->>'affiliation' = 'University of Sunderland';
+
+-- Array operations
+SELECT name, skills
+FROM users 
+WHERE 'JavaScript' = ANY(skills);
+
+-- Full-text search
+SELECT name, email
+FROM users 
+WHERE to_tsvector('english', name) @@ to_tsquery('Ravi');
+
+-- Window functions
+SELECT 
+  name,
+  age,
+  AVG(age) OVER() as avg_age,
+  ROW_NUMBER() OVER(ORDER BY age DESC) as age_rank
+FROM users;
+
+-- Common Table Expression (CTE)
+WITH user_stats AS (
+  SELECT 
+    education->>'institution' as institution,
+    COUNT(*) as user_count,
+    AVG(age) as avg_age
+  FROM users 
+  GROUP BY education->>'institution'
+)
+SELECT * FROM user_stats 
+WHERE user_count > 5;
+
+-- JSON aggregation
+SELECT 
+  education->>'institution' as institution,
+  json_agg(json_build_object(
+    'name', name,
+    'email', email,
+    'skills', skills
+  )) as users
+FROM users 
+GROUP BY education->>'institution';</code></pre>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-5 bg-light">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-10 mx-auto">
+                        <h2 class="text-center fw-bold mb-5 fade-in">JSON and JSONB Operations</h2>
+                        
+                        <div class="row g-4">
+                            <div class="col-lg-6">
+                                <div class="card border-0 shadow-sm fade-in">
+                                    <div class="card-header bg-primary text-white">
+                                        <h4 class="mb-0">JSON vs JSONB</h4>
+                                    </div>
+                                    <div class="card-body">
+                                        <div class="table-responsive">
+                                            <table class="table table-sm">
+                                                <thead>
+                                                    <tr>
+                                                        <th>Feature</th>
+                                                        <th>JSON</th>
+                                                        <th>JSONB</th>
+                                                    </tr>
+                                                </thead>
+                                                <tbody>
+                                                    <tr>
+                                                        <td><strong>Storage</strong></td>
+                                                        <td>Text format</td>
+                                                        <td>Binary format</td>
+                                                    </tr>
+                                                    <tr>
+                                                        <td><strong>Performance</strong></td>
+                                                        <td>Slower queries</td>
+                                                        <td>Faster queries</td>
+                                                    </tr>
+                                                    <tr>
+                                                        <td><strong>Indexing</strong></td>
+                                                        <td>Limited</td>
+                                                        <td>Full GIN support</td>
+                                                    </tr>
+                                                    <tr>
+                                                        <td><strong>Operators</strong></td>
+                                                        <td>Basic</td>
+                                                        <td>Rich operators</td>
+                                                    </tr>
+                                                </tbody>
+                                            </table>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="col-lg-6">
+                                <div class="card border-0 shadow-sm fade-in">
+                                    <div class="card-header bg-success text-white">
+                                        <h4 class="mb-0">JSONB Operators</h4>
+                                    </div>
+                                    <div class="card-body">
+                                        <pre class="bg-light p-3 rounded"><code>-- Extract value
+SELECT education->>'institution' FROM users;
+
+-- Extract as JSON
+SELECT education->'institution' FROM users;
+
+-- Path extraction
+SELECT education#>'{institution}' FROM users;
+
+-- Contains
+SELECT * FROM users 
+WHERE education @> '{"institution": "ISMT Butwal"}';
+
+-- Key exists
+SELECT * FROM users 
+WHERE education ? 'degree';
+
+-- Any key exists
+SELECT * FROM users 
+WHERE education ?| array['degree', 'major'];
+
+-- All keys exist
+SELECT * FROM users 
+WHERE education ?& array['institution', 'affiliation'];
+
+-- Remove key
+UPDATE users 
+SET education = education - 'temporary_field';</code></pre>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-5">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-10 mx-auto">
+                        <h2 class="text-center fw-bold mb-5 fade-in">Performance Optimization</h2>
+                        
+                        <div class="row g-4">
+                            <div class="col-lg-4">
+                                <div class="card h-100 border-0 shadow-sm text-center fade-in">
+                                    <div class="card-body">
+                                        <i class="fas fa-search fa-3x text-primary mb-3"></i>
+                                        <h5>Indexing Strategies</h5>
+                                        <p class="card-text mb-3">
+                                            Optimize query performance with various index types for different use cases.
+                                        </p>
+                                        <div class="bg-light p-2 rounded">
+                                            <code>
+                                                CREATE INDEX idx_email ON users(email);<br>
+                                                CREATE INDEX idx_education_gin ON users USING GIN(education);<br>
+                                                CREATE INDEX idx_skills_gin ON users USING GIN(skills);
+                                            </code>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="col-lg-4">
+                                <div class="card h-100 border-0 shadow-sm text-center fade-in">
+                                    <div class="card-body">
+                                        <i class="fas fa-chart-line fa-3x text-success mb-3"></i>
+                                        <h5>Query Analysis</h5>
+                                        <p class="card-text mb-3">
+                                            Use EXPLAIN and ANALYZE to understand and optimize query execution plans.
+                                        </p>
+                                        <div class="bg-light p-2 rounded">
+                                            <code>
+                                                EXPLAIN ANALYZE<br>
+                                                SELECT * FROM users<br>
+                                                WHERE education->>'institution' = 'ISMT Butwal';
+                                            </code>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="col-lg-4">
+                                <div class="card h-100 border-0 shadow-sm text-center fade-in">
+                                    <div class="card-body">
+                                        <i class="fas fa-layer-group fa-3x text-warning mb-3"></i>
+                                        <h5>Connection Pooling</h5>
+                                        <p class="card-text mb-3">
+                                            Manage database connections efficiently for high-performance applications.
+                                        </p>
+                                        <div class="bg-light p-2 rounded">
+                                            <code>
+                                                const pool = new Pool({<br>
+                                                &nbsp;&nbsp;max: 20,<br>
+                                                &nbsp;&nbsp;idleTimeoutMillis: 30000<br>
+                                                });
+                                            </code>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-5 bg-light">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-10 mx-auto">
+                        <div class="card border-0 shadow-sm fade-in">
+                            <div class="card-body p-5">
+                                <h2 class="h3 fw-bold mb-4 text-center">PostgreSQL vs Other Databases</h2>
+                                
+                                <div class="table-responsive">
+                                    <table class="table table-striped">
+                                        <thead class="table-dark">
+                                            <tr>
+                                                <th>Feature</th>
+                                                <th>PostgreSQL</th>
+                                                <th>MySQL</th>
+                                                <th>MongoDB</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody>
+                                            <tr>
+                                                <td><strong>Data Model</strong></td>
+                                                <td>Relational + JSON</td>
+                                                <td>Relational</td>
+                                                <td>Document</td>
+                                            </tr>
+                                            <tr>
+                                                <td><strong>ACID Compliance</strong></td>
+                                                <td>Full ACID</td>
+                                                <td>Full ACID</td>
+                                                <td>Limited</td>
+                                            </tr>
+                                            <tr>
+                                                <td><strong>JSON Support</strong></td>
+                                                <td>Native JSONB</td>
+                                                <td>Basic JSON</td>
+                                                <td>Native BSON</td>
+                                            </tr>
+                                            <tr>
+                                                <td><strong>Full-text Search</strong></td>
+                                                <td>Built-in</td>
+                                                <td>Basic</td>
+                                                <td>Text indexes</td>
+                                            </tr>
+                                            <tr>
+                                                <td><strong>Extensibility</strong></td>
+                                                <td>Highly extensible</td>
+                                                <td>Limited</td>
+                                                <td>Limited</td>
+                                            </tr>
+                                            <tr>
+                                                <td><strong>Licensing</strong></td>
+                                                <td>Open source</td>
+                                                <td>Dual license</td>
+                                                <td>Open source</td>
+                                            </tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 mb-4">
+                    <h5><i class="fas fa-code me-2"></i>Ravi Pandey</h5>
+                    <p class="text-muted">ISMT Butwal | Affiliated with University of Sunderland</p>
+                </div>
+                <div class="col-lg-2 col-md-3 mb-4">
+                    <h6>Technologies</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="../../html.html">HTML</a></li>
+                        <li><a href="../../css.html">CSS</a></li>
+                        <li><a href="../../bootstrap.html">Bootstrap</a></li>
+                        <li><a href="../../javascript.html">JavaScript</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2 col-md-3 mb-4">
+                    <h6>Databases</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="sql.html">SQL</a></li>
+                        <li><a href="nosql.html">NoSQL</a></li>
+                        <li><a href="mongodb.html">MongoDB</a></li>
+                        <li><a href="postgresql.html">PostgreSQL</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2 col-md-3 mb-4">
+                    <h6>Portfolio</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="../../about.html">About</a></li>
+                        <li><a href="../../contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2 col-md-3 mb-4">
+                    <h6>Resources</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="#" onclick="window.print()">Print Version</a></li>
+                    </ul>
+                </div>
+            </div>
+            <hr class="my-4">
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <p class="text-muted mb-0">&copy; 2024 Ravi Pandey, ISMT Butwal (Affiliated with University of Sunderland)</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <small class="text-muted">Designed for accessibility and performance</small>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <button class="back-to-top" aria-label="Back to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="../../assets/js/main.js"></script>
+</body>
+</html>
